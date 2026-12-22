@@ -23,7 +23,7 @@ const T = {
     fallback: 'لا توجد إجابة جاهزة لهذا السؤال. أرسله عبر نموذج الطلب وسأرد عليك بنفسي.',
     answers: {
       tool: 'يعتمد على ما تريده:\n• لمعرفة هل قيم الـ PID مضبوطة: Step Response\n• إذا كان هناك اهتزاز أو ضوضاء: Noise Lab\n• قبل أول طيران: Setup Check\n• إعدادات الـ ESC: ESC Guide',
-      price: 'قراءة سجل Blackbox بـ $10، ومراجعة الإعدادات بـ $10.\nالتجهيز عن بعد والتجهيز الحضوري سعرهم بعد المعاينة.',
+      price: 'قراءة سجل Blackbox بـ $10، ومراجعة الإعدادات بـ $10.\nالتجهيز عن بعد سعره بعد المعاينة.',
       order: 'املأ نموذج الطلب أسفل الخدمات، واختر الإرسال عبر واتساب أو الإيميل.',
       shake: 'ابدأ بالقطع: افحص المراوح والمحركات وشدّ البراغي.\nثم افتح سجل Blackbox في Noise Lab لمعرفة مصدر الضوضاء.\nوإذا أردت من يقرأه لك، اطلب خدمة قراءة السجل.'
     },
@@ -44,7 +44,7 @@ const T = {
     fallback: "I don't have a ready answer for that. Send it through the request form and I'll reply myself.",
     answers: {
       tool: 'It depends on what you need:\n• Check if your PIDs are tuned: Step Response\n• Vibration or noise: Noise Lab\n• Before the first flight: Setup Check\n• ESC settings: ESC Guide',
-      price: 'Blackbox log reading is $10, and settings review is $10.\nRemote and in-person setup are priced after a check.',
+      price: 'Blackbox log reading is $10, and settings review is $10.\nRemote setup is priced after a check.',
       order: 'Fill in the request form under Services, then send it on WhatsApp or by email.',
       shake: 'Start with the hardware: check the props and motors, and tighten the screws.\nThen open a Blackbox log in Noise Lab to find where the noise comes from.\nIf you want someone to read it for you, request a log reading.'
     },
