@@ -1,0 +1,15 @@
+{
+  "latest": {
+    "youtube_auto": true,
+    "youtube": "",
+    "instagram": "",
+    "track": ""
+  },
+  "updates": [
+    {
+      "type": "new",
+      "ar": "أداة ESC Guide متاحة الآن في GyroGhost Lab.",
+      "en": "ESC Guide is now live in GyroGhost Lab."
+    }
+  ]
+}

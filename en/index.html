@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GyroGhost · FPV drone setup and tuning</title>
+<meta name="description" content="Free tools, FPV drone tuning and setup services, and guides from Bader.">
+<meta property="og:title" content="GyroGhost · FPV drone setup and tuning">
+<meta property="og:description" content="Free tools, FPV drone tuning and setup services, and guides from Bader.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="ar" href="../">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="#top" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+      <a class="lang" href="../" lang="ar" hreflang="ar">عربي</a>
+    </div>
+    <nav aria-label="Menu">
+      <ul>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#latest">Latest</a></li>
+        <li><a href="#updates">Updates</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="#order">Request a service</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero">
+    <div class="hero-text">
+      <p class="kicker">FPV · Betaflight · EdgeTX · ExpressLRS</p>
+      <h1>Everything you need to set up your drone, in one place</h1>
+      <p class="lead">Free tools, tuning and setup services, and guides from Bader.</p>
+      <div class="cta">
+        <a class="btn primary" href="#tools">Try the tools</a>
+        <a class="btn ghost" href="#services">Browse services</a>
+      </div>
+    </div>
+    <div class="hero-pic" role="img" aria-label="Drone photo" style="background-image:url('../assets/hero.jpg')"></div>
+  </section>
+
+  <section class="wrap" id="tools">
+    <div class="head">
+      <h2>Tools</h2>
+      <a class="link" href="https://gyroghost.github.io/step-response/">Open GyroGhost Lab</a>
+    </div>
+    <div class="tools">
+        <a class="tool" href="https://gyroghost.github.io/step-response/#step-response"><b>Step Response</b><span>Check if your PIDs are tuned.</span></a>
+        <a class="tool" href="https://gyroghost.github.io/step-response/#noise-lab"><b>Noise Lab</b><span>Find where your noise comes from.</span></a>
+        <a class="tool" href="https://gyroghost.github.io/step-response/#setup-check"><b>Setup Check</b><span>Catch setup mistakes before you fly.</span></a>
+        <a class="tool" href="https://gyroghost.github.io/step-response/#gglink"><b>GG Link</b><span>ExpressLRS link monitor for your radio.</span></a>
+        <a class="tool" href="https://gyroghost.github.io/step-response/#esc-guide"><b>ESC Guide</b><span>Starting ESC settings for your motors.</span></a>
+    </div>
+  </section>
+
+  <section class="wrap" id="services">
+    <h2>Services</h2>
+    <p class="sub">Send me your problem or your files, and I'll put together the fix and follow up with you.</p>
+    <ul class="services">
+        <li><div class="t"><b>Blackbox log reading</b><span>Send your BBL file and get a report with suggested PID and filter values.</span></div><span class="price">$10</span></li>
+        <li><div class="t"><b>Settings review</b><span>Send your diff all and get it back fixed, with every change explained.</span></div><span class="price">$10</span></li>
+        <li><div class="t"><b>Remote setup</b><span>A screen-share session: Betaflight, ELRS, ESC and your radio.</span></div><span class="price">After a check</span></li>
+        <li><div class="t"><b>In-person setup</b><span>In Kuwait. Bring your drone and get it back ready to fly.</span></div><span class="price">After a check</span></li>
+        <li><div class="t"><b>Online courses</b><span>Learn to set up and tune your drone from home, step by step.</span></div><span class="price">To be announced</span></li>
+    </ul>
+
+    <form class="order" id="orderForm" novalidate>
+      <div id="order">
+        <h3>Orders and questions</h3>
+        <p>Fill in your details and what you need, and your message reaches me on WhatsApp or email.</p>
+      </div>
+      <div class="grid">
+        <label>Name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Your number or email<input name="contact" type="text" dir="auto" autocomplete="email"></label>
+        <label>Service
+          <select name="service">
+              <option>General question</option>
+              <option>Blackbox log reading</option>
+              <option>Settings review</option>
+              <option>Remote setup</option>
+              <option>In-person setup</option>
+              <option>Online courses</option>
+          </select>
+        </label>
+        <label>Drone details<input name="drone" type="text" dir="auto" placeholder="Optional: 5 inch, Betaflight, ELRS"></label>
+      </div>
+      <label>What do you need?<textarea name="msg" rows="4" dir="auto" placeholder="Describe the problem or request" required></textarea></label>
+      <p class="err" role="alert" hidden>Add your name and what you need before sending.</p>
+      <div class="send">
+        <button class="btn primary" type="button" id="sendWa">Send on WhatsApp</button>
+        <button class="btn ghost" type="button" id="sendMail">Send by email</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="wrap" id="latest">
+    <h2>Latest</h2>
+    <div class="latest">
+      <article class="vid" data-video="instagram">
+        <div class="frame"></div>
+        <a class="cap" href="#" target="_blank" rel="noopener"><span class="ico ig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".8" fill="#fff"/></svg></span><span><b>Instagram</b><small>Watch the latest video</small></span></a>
+      </article>
+      <article class="vid wide" data-video="youtube">
+        <div class="frame"></div>
+        <a class="cap" href="#" target="_blank" rel="noopener"><span class="ico yt"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="4" fill="#fff"/><path d="M10.5 9.5l4 2.5-4 2.5z" fill="#E03A3E"/></svg></span><span><b>YouTube</b><small>Watch the latest video</small></span></a>
+      </article>
+      <article class="vid" data-video="track">
+        <div class="frame"></div>
+        <a class="cap" href="#" target="_blank" rel="noopener"><span class="ico tr"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V3" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M7 4h12l-2.5 4L19 12H7z" fill="#fff"/></svg></span><span><b>The track</b><small>Latest from the track</small></span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="updates">
+    <div class="box">
+      <h2>Updates and known issues</h2>
+      <ul class="updates" id="updatesList"></ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · Bader</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="chat">
+  <section class="panel" id="chatPanel" aria-label="Ask the assistant" hidden>
+    <div class="panel-head">
+      <div><h2>Ask the assistant</h2><p>Quick answers about the tools and services</p></div>
+      <button class="x" type="button" id="chatClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="msgs" id="chatMsgs" aria-live="polite"><div class="msg">Hi! Pick a question below or type your own.</div></div>
+    <div class="quick">
+        <button type="button">Which tool is right for me?</button>
+        <button type="button">What are the prices?</button>
+        <button type="button">How do I request a service?</button>
+        <button type="button">My drone shakes, what should I do?</button>
+    </div>
+    <form class="ask" id="chatForm">
+      <label><span class="sr">Your question</span><input name="q" type="text" dir="auto" placeholder="Type your question" autocomplete="off"></label>
+      <button type="submit" aria-label="Send">&#10148;</button>
+    </form>
+  </section>
+  <button class="btn primary fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel">Ask the assistant</button>
+</div>
+
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
