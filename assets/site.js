@@ -1,6 +1,6 @@
 // GyroGhost site script. Contact details and links live here; videos and updates live in content.json.
 const CONFIG = {
-  whatsapp: '96596091956',
+  whatsapp: '96599702828',
   email: 'bact2828@hotmail.com',
   profiles: {
     instagram: 'https://www.instagram.com/bader.fpv/',
