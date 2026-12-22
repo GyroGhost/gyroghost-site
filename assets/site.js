@@ -191,6 +191,17 @@ function startTicker(items) {
 
 /* ---------- articles: newest 3 posts from the Blogger feed ---------- */
 const BLOG_FEED = 'https://baderfpv.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=3&callback=ggArticles';
+// Some posts have no title in Blogger, so fall back to the first heading or the first line of the post.
+function postTitle(e) {
+  const t = ((e.title && e.title.$t) || '').trim();
+  if (t) return t;
+  const html = (e.content && e.content.$t) || (e.summary && e.summary.$t) || '';
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const h = doc.querySelector('h1, h2, h3, h4');
+  let text = ((h && h.textContent) || doc.body.textContent || '').replace(/\s+/g, ' ').trim();
+  if (text.length > 90) text = text.slice(0, 88).replace(/\s+\S*$/, '') + '…';
+  return text;
+}
 window.ggArticles = (data) => {
   const list = document.getElementById('artsList');
   const entries = (data && data.feed && data.feed.entry) || [];
@@ -202,7 +213,7 @@ window.ggArticles = (data) => {
     if (!link) return;
     const a = el('a', { class: 'art', href: link.href, target: '_blank', rel: 'noopener' }, [
       el('span', { class: 'art-date', text: String((e.published && e.published.$t) || '').slice(0, 10) }),
-      el('b', { dir: 'rtl', text: (e.title && e.title.$t) || '' }),
+      el('b', { dir: 'rtl', text: postTitle(e) }),
       el('span', { class: 'art-more', text: more })
     ]);
     list.appendChild(a);
