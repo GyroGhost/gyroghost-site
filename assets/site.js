@@ -189,6 +189,32 @@ function startTicker(items) {
   }, 5000);
 }
 
+/* ---------- articles: newest 3 posts from the Blogger feed ---------- */
+const BLOG_FEED = 'https://baderfpv.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=3&callback=ggArticles';
+window.ggArticles = (data) => {
+  const list = document.getElementById('artsList');
+  const entries = (data && data.feed && data.feed.entry) || [];
+  if (!list || !entries.length) return;
+  const more = LANG === 'en' ? 'Read the article' : 'اقرأ المقال';
+  list.textContent = '';
+  entries.forEach((e) => {
+    const link = (e.link || []).find((l) => l.rel === 'alternate');
+    if (!link) return;
+    const a = el('a', { class: 'art', href: link.href, target: '_blank', rel: 'noopener' }, [
+      el('span', { class: 'art-date', text: String((e.published && e.published.$t) || '').slice(0, 10) }),
+      el('b', { dir: 'rtl', text: (e.title && e.title.$t) || '' }),
+      el('span', { class: 'art-more', text: more })
+    ]);
+    list.appendChild(a);
+  });
+};
+if (document.getElementById('artsList')) {
+  const sc = document.createElement('script');
+  sc.src = BLOG_FEED;
+  sc.async = true;
+  document.body.appendChild(sc);
+}
+
 /* ---------- assistant ---------- */
 const fab = document.getElementById('chatFab');
 const panel = document.getElementById('chatPanel');
