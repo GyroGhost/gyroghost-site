@@ -1,5 +1,6 @@
 """Puts the newest long YouTube video (no Shorts) into content.json."""
 import json
+import time
 import pathlib
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -7,6 +8,7 @@ import xml.etree.ElementTree as ET
 CHANNEL_ID = "UCYzheTHkJSoU87HCkomIe2A"
 # UULF + channel id without "UC" = the channel's uploads without Shorts
 FEED = "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF" + CHANNEL_ID[2:]
+CHANNEL_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=" + CHANNEL_ID
 CONTENT = pathlib.Path(__file__).resolve().parent.parent / "content.json"
 NS = {"atom": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -26,9 +28,20 @@ def main():
     if not latest.get("youtube_auto", True):
         print("youtube_auto is false, leaving the link as it is")
         return
-    req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 GyroGhost-site"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        vid = newest_video(r.read().decode("utf-8"))
+    vid = None
+    # YouTube's feed sometimes answers 404/500 for a while; try a few times, then the full channel feed.
+    for url in (FEED, FEED, FEED, CHANNEL_FEED):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 GyroGhost-site"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                vid = newest_video(r.read().decode("utf-8"))
+            break
+        except Exception as err:
+            print("feed failed:", url, err)
+            time.sleep(10)
+    else:
+        print("YouTube feed unavailable right now, keeping the current link")
+        return
     if not vid:
         print("no video found in the feed")
         return
