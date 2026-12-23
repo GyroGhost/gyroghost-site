@@ -24,7 +24,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/update_youtube.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: python scripts/update_feed.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: python scripts/send_newsletter.py
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
