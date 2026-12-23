@@ -9,11 +9,12 @@
 <meta property="og:description" content="Free tools, FPV drone tuning and setup services, and guides from Bader.">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="ar" href="../">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="../feed.xml">
 <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css?v=8">
+<link rel="stylesheet" href="../assets/style.css?v=11">
 </head>
 <body>
 <header>
@@ -30,6 +31,7 @@
         <li><a href="#latest">Latest</a></li>
         <li><a href="#articles">Articles</a></li>
         <li><a href="#updates">Updates</a></li>
+        <li><a href="#subscribe">Newsletter</a></li>
       </ul>
     </nav>
     <a class="btn primary" href="#order">Request a service</a>
@@ -160,6 +162,24 @@
       <ul class="updates" id="updatesList"></ul>
     </div>
   </section>
+  <section class="wrap" id="subscribe" hidden>
+    <div class="sub-box">
+      <div class="sub-text">
+        <h2>Newsletter</h2>
+        <p>Subscribe to get everything new in your inbox: videos, articles and updates.</p>
+      </div>
+      <div class="sub-opts">
+        <div class="sub-opt" id="subMail" hidden>
+          <form class="sub-form" id="subForm" method="post" target="_blank">
+            <label><span class="sr">Your email</span><input type="email" name="email" required dir="ltr" placeholder="Your email" autocomplete="email"></label>
+            <input type="hidden" name="embed" value="1">
+            <button class="btn primary" type="submit">Subscribe</button>
+          </form>
+          <small class="sub-note">You'll get a confirmation email after subscribing.</small>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -196,6 +216,6 @@
   <button class="btn primary fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel">Ask the assistant</button>
 </div>
 
-<script src="../assets/site.js?v=8" defer></script>
+<script src="../assets/site.js?v=11" defer></script>
 </body>
 </html>
