@@ -7,6 +7,7 @@ Needs the repository secret BUTTONDOWN_API_KEY. Without it the script does nothi
 The first run only records what is already in the feed and sends nothing,
 so subscribers never get the old items in a burst.
 """
+import email.utils
 import html
 import json
 import os
@@ -14,12 +15,15 @@ import pathlib
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FEED = ROOT / "feed.xml"
 SENT = ROOT / "data" / "newsletter-sent.json"
 API = "https://api.buttondown.com/v1/emails"
 SITE = "https://gyroghost.com/"
+# Items older than this when first seen are recorded but not emailed (old videos found later, for example).
+MAX_AGE = timedelta(days=3)
 
 
 def feed_items():
@@ -32,6 +36,7 @@ def feed_items():
             "guid": it.findtext("guid", default=""),
             "title": it.findtext("title", default="").strip(),
             "link": it.findtext("link", default="").strip(),
+            "date": email.utils.parsedate_to_datetime(it.findtext("pubDate")) if it.findtext("pubDate") else None,
         })
     return items
 
@@ -85,14 +90,16 @@ def main():
         return
     first_run = not SENT.exists()
     sent = set(json.loads(SENT.read_text(encoding="utf-8"))) if not first_run else set()
-    new = [i for i in items if i["guid"] and i["guid"] not in sent]
+    cutoff = datetime.now(timezone.utc) - MAX_AGE
+    new = [i for i in items if i["guid"] and i["guid"] not in sent
+           and (i["date"] is None or i["date"] >= cutoff)]
     if first_run:
         print(f"First run: recording {len(items)} existing items without emailing them")
     elif not new:
         print("Nothing new for the newsletter")
-        return
     elif not send(*build_email(new), key):
         raise SystemExit(1)
+    # Old items are recorded too, so they are never emailed later.
     sent.update(i["guid"] for i in items)
     SENT.parent.mkdir(exist_ok=True)
     SENT.write_text(json.dumps(sorted(sent), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -17,6 +17,8 @@ import pathlib
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
+
+import yt_api
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -163,7 +165,20 @@ def main():
     data = json.loads(CONTENT.read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     items = content_items(data)
-    for name, url, parser in (("YouTube", YOUTUBE_FEED, youtube_items), ("Blog", BLOG_FEED, blog_items)):
+    sources = [("Blog", BLOG_FEED, blog_items)]
+    api_ok = False
+    if yt_api.key():
+        try:
+            items += [{"guid": "yt:" + v["id"], "title": "فيديو جديد: " + v["title"],
+                       "link": "https://www.youtube.com/watch?v=" + v["id"],
+                       "description": v["description"][:400], "date": parse_date(v["published"])}
+                      for v in yt_api.uploads(CHANNEL_ID, shorts=True, limit=10)]
+            api_ok = True
+        except Exception as err:
+            print("YouTube API failed, trying the RSS feed:", err)
+    if not api_ok:
+        sources.insert(0, ("YouTube", YOUTUBE_FEED, youtube_items))
+    for name, url, parser in sources:
         try:
             items += parser(fetch(url))
         except Exception as err:  # one source failing should not stop the rest

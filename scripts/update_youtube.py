@@ -5,6 +5,8 @@ import pathlib
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import yt_api
+
 CHANNEL_ID = "UCYzheTHkJSoU87HCkomIe2A"
 # UULF + channel id without "UC" = the channel's uploads without Shorts
 FEED = "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF" + CHANNEL_ID[2:]
@@ -29,8 +31,19 @@ def main():
         print("youtube_auto is false, leaving the link as it is")
         return
     vid = None
+    if yt_api.key():
+        try:
+            try:
+                items = yt_api.uploads(CHANNEL_ID, shorts=False, limit=5)
+            except Exception as err:
+                # If the long-videos-only list is not served, use all uploads.
+                print("long-videos list failed, using all uploads:", err)
+                items = yt_api.uploads(CHANNEL_ID, shorts=True, limit=5)
+            vid = items[0]["id"] if items else None
+        except Exception as err:
+            print("YouTube API failed, trying the RSS feed:", err)
     # YouTube's feed sometimes answers 404/500 for a while; try a few times, then the full channel feed.
-    for url in (FEED, FEED, FEED, CHANNEL_FEED):
+    for url in (() if vid else (FEED, FEED, FEED, CHANNEL_FEED)):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 GyroGhost-site"})
             with urllib.request.urlopen(req, timeout=30) as r:
@@ -39,8 +52,8 @@ def main():
         except Exception as err:
             print("feed failed:", url, err)
             time.sleep(10)
-    else:
-        print("YouTube feed unavailable right now, keeping the current link")
+    if not vid:
+        print("YouTube unavailable right now, keeping the current link")
         return
     if not vid:
         print("no video found in the feed")
