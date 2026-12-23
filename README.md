@@ -12,7 +12,14 @@ Arabic at `/`, English at `/en/`.
 | Updates and known issues | `content.json` → `updates` (`type` is `new` or `issue`, text in `ar` and `en`) |
 | Hero photo | Upload a landscape photo as `assets/hero.jpg` |
 | WhatsApp number, email | `assets/site.js` → `CONFIG` |
+| Email subscriptions (Buttondown username) | `assets/site.js` → `CONFIG.buttondown` |
 | Page text | `index.html` (Arabic) and `en/index.html` (English) |
+
+## Feed
+
+`feed.xml` lists everything new: YouTube uploads, blog posts, the Instagram and track links, and `updates`.
+The `Update latest videos and feed` workflow rebuilds it every 6 hours and whenever `content.json` changes.
+`scripts/send_newsletter.py` then emails anything new to newsletter subscribers through the Buttondown API, as one email per run. It needs the repository secret `BUTTONDOWN_API_KEY` (Settings → Secrets and variables → Actions) and sends nothing on its first run.
 
 ## Custom domain
 
