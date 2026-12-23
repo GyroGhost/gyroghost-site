@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GyroGhost</title>
+    <link>https://gyroghost.com/</link>
+    <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
+    <language>ar</language>
+    <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 07:42:48 +0000</lastBuildDate>
+    <item>
+      <title>ريل جديد على Instagram</title>
+      <link>https://www.instagram.com/p/DhKiEbxxjQI/</link>
+      <guid isPermaLink="false">instagram:https://www.instagram.com/p/DhKiEbxxjQI/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>فيديو جديد من التراك</title>
+      <link>https://www.youtube.com/shorts/iHfKc9e3hzc</link>
+      <guid isPermaLink="false">yt:iHfKc9e3hzc</guid>
+      <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>أداة ESC Guide متاحة الآن في GyroGhost Lab.</title>
+      <link>https://gyroghost.com/#updates</link>
+      <guid isPermaLink="false">update:9c640438133e</guid>
+      <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
+      <description>ESC Guide is now live in GyroGhost Lab.</description>
+    </item>
+    <item>
+      <title>مقال جديد: Betaflight 2026.12</title>
+      <link>https://baderfpv.blogspot.com/2026/12/betaflight-2026.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-3058789530204106399</guid>
+      <pubDate>Tue, 08 Dec 2026 10:22:30 +0000</pubDate>
+      <description>Betaflight 2026.12 كل شي عن التحديث الجديد مقدمة: تحديث Betaflight 2026.12 هو ثاني إصدار رئيسي في سنة 2026، وأكبر تغيير فيه هو طريقة توزيع المنافذ: كل ميزة صار لها إعداد Port خاص فيها بدل جدول Ports القديم. مع التحديث يأتي أيضا Kalman position estimator جديد، وHeading Hold، وGPS Rescue أسرع وأدق، ودعم تجريبي للطائرات (Fixed-wing)، وتطبيق iOS ، وأول إصدار نهائي من Betaflight Bridge. Betaflight صار </description>
+    </item>
+    <item>
+      <title>مقال جديد: LQ, RSSI و SNR</title>
+      <link>https://baderfpv.blogspot.com/2026/12/lq-rssi-snr-rc-expresslrs-crossfire-lq.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-388675794596949678</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:35 +0000</pubDate>
+      <description>LQ, RSSI و SNR شرح مؤشرات إشارة RC لـ ExpressLRS وCrossfire تُعدّ كلٌّ من جودة الإشارة ( LQ ) وقوة الإشارة ( RSSI ) ونسبة الإشارة إلى الضوضاء ( SNR ) مقاييس مهمة لضمان اتصال لاسلكي موثوق في طائرات FPV التي تستخدم ExpressLRS أو Crossfire. ورغم أنها تُقدّم معلومات قيّمة، إلا أنها تقيس جوانب مختلفة من الاتصال. يُساعد فهم الفروقات بين LQ و RSSI و SNR الطيارين على مراقبة جودة الإشارة أثناء الطيران، وتق</description>
+    </item>
+    <item>
+      <title>مقال جديد: شرح PINIO في Betaflight</title>
+      <link>https://baderfpv.blogspot.com/2026/10/pinio-betaflight.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-1939269944345545465</guid>
+      <pubDate>Tue, 06 Oct 2026 15:32:58 +0000</pubDate>
+      <description>شرح PINIO في Betaflight ما هو PINIO؟ PINIO (اختصار Pin Input/Output) ميزة في Betaflight تحوّل أي بن (pin) في معالج الفلايت كنترولر إلى مفتاح ON/OFF تتحكم فيه من الريموت. بمعنى أبسط: تقدر تشغّل وتطفّي جهاز على الدرون من مفتاح في الريموت، بدون ما تلمس الدرون. فايدتها؟ أشهر الاستخدامات: تشغيل وإطفاء الـ VTX : تطفيه وأنت تضبط الدرون على الطاولة عشان ما يحتر. التبديل بين كاميرتين (Camera switch). تشغيل</description>
+    </item>
+    <item>
+      <title>مقال جديد: كيفية إصلاح محاذاة لوحة التحكم في برنامج Betaflight</title>
+      <link>https://baderfpv.blogspot.com/2026/10/betaflight.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-7550526691045544940</guid>
+      <pubDate>Fri, 02 Oct 2026 12:01:12 +0000</pubDate>
+      <description>كيفية إصلاح محاذاة لوحة التحكم في برنامج Betaflight يُقدّم الإصدار الأخير من برنامج Betaflight Configurator (2026.6) ميزةً بالغة الأهمية: معالج محاذاة وحدة التحكم . فهو يُحدّد تلقائيًا الوضعية الصحيحة لوحدة التحكم، سيُغنيك عن حساب قيم المحاذاة (Roll, Pitch وYaw) يدويا بالنسبة للمبتدئين، تُزيل هذه الميزة إحدى أكثر مراحل إعداد طائرة FPV تعقيدا. لماذا يُعدّ توافق Board Alignment أمرا مهما؟ تحتوي معظم</description>
+    </item>
+    <item>
+      <title>مقال جديد: كيفية تغيير Rates أثناء الطيران باستخدام مفتاح بالريموت</title>
+      <link>https://baderfpv.blogspot.com/2026/09/rates.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-7758781437156618864</guid>
+      <pubDate>Sat, 26 Sep 2026 09:26:13 +0000</pubDate>
+      <description>كيفية تغيير Rates أثناء الطيران باستخدام مفتاح بالريموت يُعدّ تغيير السرغات في أي وقت باستخدام مفتاح على الريموت مفيدا لاختبار rates جديدة، والتكيف مع أساليب الطيران المختلفة، والتقدم تدريجيا كطيار. فبدلا من الهبوط، وتوصيل الدرون بـ Betaflight، وإعادة الضبط ، يمكنك تعيين عدة rate وتغييرها فورا أثناء الطيران - أو قبل الإقلاع. ما هو Rate Profiles؟ تُشبه Rate profiles في Betaflight بصفحات منفصلة حيث </description>
+    </item>
+    <item>
+      <title>مقال جديد: المميزات الجديدة في Betaflight 2026.6</title>
+      <link>https://baderfpv.blogspot.com/2026/08/betaflight-20266.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-6285408843573819163</guid>
+      <pubDate>Mon, 17 Aug 2026 18:59:11 +0000</pubDate>
+      <description>المميزات الجديدة في Betaflight 2026.6 تتبع Betaflight الآن دورة إصدارات رئيسية كل ستة أشهر، ومن المتوقع أن يكون الإصدار التالي هو 2026.06.0. وفقا لصفحة Betaflight على GitHub، يوجد أكثر من 260 طلب سحب مرتبط بهذا الإصدار. يبدو لي أن التغييرات الجديدة المتعلقة بتحسينات racing وfreestyle أقل في هذا التحديث مقارنة بالتحديث السابق. ولكن تتوسع Betaflight لتشمل منصات أوسع ، لا سيما في مجالات مثل (GPS)، وا</description>
+    </item>
+    <item>
+      <title>مقال جديد: إتقان التحكم في Throttle</title>
+      <link>https://baderfpv.blogspot.com/2026/07/throttle.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-1186235699187584281</guid>
+      <pubDate>Fri, 31 Jul 2026 05:05:43 +0000</pubDate>
+      <description>إتقان التحكم في Throttle كيفية إعداد وضع Throttle المتوسط والعالي في برنامج Betaflight عندما تكون الدرون قوية جدا ، فإن تحريك عصا التحكم في السرعة بضعة ملليمترات قد ينقلها من الارض إلى الانطلاق نحو الفضاء. هذه الحساسية العالية لعصا التحكم تجعل الطيران السلس صعبا، خاصةً عند الطيران عبر ممرات ضيقة أو محاولة الحفاظ على الارتفاع. لهذا السبب، يوفر برنامج Betaflight إعدادات Throttle Mid و Throttle Expo.</description>
+    </item>
+    <item>
+      <title>مقال جديد: استخدام محركاتك كأجهزة إنذار</title>
+      <link>https://baderfpv.blogspot.com/2026/07/blog-post.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-5794225401417180932</guid>
+      <pubDate>Sat, 11 Jul 2026 03:43:15 +0000</pubDate>
+      <description>استخدام محركاتك كأجهزة إنذار هل فقدت طائرتك FPV في مكان ما صعب الوصول إليها ؟ قد يكون العثور عليها بدون جهاز إنذار مهمة شاقة. هناك ميزة تسمى DShot Beacon والتي تستخدم محركاتك كأجهزة إنذار. ما هو DShot Beacon؟ DShot Beacon هي ميزة تسمح لمحركات طائرتك بإصدار صوت صفير مثل صوت بدء التشغيل الذي تسمعه عند توصيل البطارية لأول مرة. إذا لم يكن لديك جهاز صوتي خارجي مثبت في طائرتك FPV، فإن إعداد DShot Beacon</description>
+    </item>
+    <item>
+      <title>مقال جديد: أفضل إعدادات للـ Tiny Whoop    في   Betaflight وBluejay  وRadio</title>
+      <link>https://baderfpv.blogspot.com/2026/06/tiny-whoop-betaflight-bluejay-radio.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-8389597964498532449</guid>
+      <pubDate>Thu, 25 Jun 2026 05:33:48 +0000</pubDate>
+      <description>أفضل إعدادات للـ Tiny Whoop في Betaflight وBluejay وRadio تتمتع الـ Tiny Whoops بشعبية كبيرة بين طياري FPV نظرا لحجمها الصغير وقدرتها على الحركة، مما يجعلها مثالية للطيران الداخلي والأماكن الضيقة. ولكن يتطلب الحصول على أفضل أداء للـ Tiny Whoop ضبطا دقيقا لإعدادات مختلفة في Betaflight وBluejay وFPV وجهاز الراديو في هذا البرنامج التعليمي، سأرشدك خلال الإعدادات المثالية لمساعدتك في الحصول على أقصى اس</description>
+    </item>
+    <item>
+      <title>مقال جديد: كيفية إعداد مفاتيح الريموت الخاص ببرنامج EdgeTX</title>
+      <link>https://baderfpv.blogspot.com/2026/06/mixes-edgetx-sticks-mixes-fpv.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-7919087010307976746</guid>
+      <pubDate>Tue, 16 Jun 2026 19:14:46 +0000</pubDate>
+      <description>كيفية إعداد المفاتيح في Mixes على EdgeTX إذا كنت تستخدم EdgeTX، فإن إعداد sticks وswitches على Mixes أمر ضروري لطيران طائرة FPV. هذا الدليل سيرشدك خلال العملية خطوة بخطوة. الدخول إلى صفحة Mixes: أفتح صفحة Mixes على راديو EdgeTX هنا يمكنك تعيين control sticks و switches على القنوات المختلفة التي يستخدمها FC قم بتشغيل راديو EdgeTX : من الشاشة الرئيسية ، اضغط على زر Model . انتقل إلى علامة " Mixes " </description>
+    </item>
+  </channel>
+</rss>
