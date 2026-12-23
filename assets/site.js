@@ -2,6 +2,9 @@
 const CONFIG = {
   whatsapp: '96599702828',
   email: 'bact2828@hotmail.com',
+  // Email subscriptions: your Buttondown username (from buttondown.com/USERNAME). Leave '' to hide the form.
+  buttondown: '',
+
   profiles: {
     instagram: 'https://www.instagram.com/bader.fpv/',
     youtube: 'https://www.youtube.com/@bader-fpv',
@@ -81,6 +84,20 @@ if (form) {
       '&body=' + encodeURIComponent(text());
   });
 }
+
+/* ---------- newsletter: email subscriptions through Buttondown ---------- */
+(() => {
+  const box = document.getElementById('subscribe');
+  if (!box) return;
+  if (CONFIG.buttondown) {
+    document.getElementById('subForm').action =
+      'https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(CONFIG.buttondown);
+    document.getElementById('subMail').hidden = false;
+  }
+  const on = !!CONFIG.buttondown;
+  box.hidden = !on;
+  document.querySelectorAll('a[href="#subscribe"]').forEach((a) => { a.parentElement.hidden = !on; });
+})();
 
 /* ---------- latest videos + updates from content.json ---------- */
 function ytId(url) {
