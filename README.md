@@ -21,6 +21,8 @@ Arabic at `/`, English at `/en/`.
 The `Update latest videos and feed` workflow rebuilds it every 6 hours and whenever `content.json` changes.
 `scripts/send_newsletter.py` then emails anything new to newsletter subscribers through the Buttondown API, as one email per run. It needs the repository secret `BUTTONDOWN_API_KEY` (Settings → Secrets and variables → Actions) and sends nothing on its first run.
 
+YouTube's public RSS feed often refuses GitHub's servers, so the scripts read the channel through the YouTube Data API when the repository secret `YOUTUBE_API_KEY` is set (free quota, a few units per run).
+
 ## Custom domain
 
 1. Settings → Pages → Source: `Deploy from a branch`, branch `main`, folder `/ (root)`.
