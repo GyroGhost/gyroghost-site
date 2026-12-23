@@ -3,7 +3,7 @@ const CONFIG = {
   whatsapp: '96599702828',
   email: 'bact2828@hotmail.com',
   // Email subscriptions: your Buttondown username (from buttondown.com/USERNAME). Leave '' to hide the form.
-  buttondown: '',
+  buttondown: 'gyroghost',
 
   profiles: {
     instagram: 'https://www.instagram.com/bader.fpv/',
