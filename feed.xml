@@ -6,7 +6,27 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 07:43:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:44:54 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: لا تضبط درونك من الصفر! 🔥 إعدادات مسبقة مجانية للمبتدئين | Betaflight 2026.12</title>
+      <link>https://www.youtube.com/watch?v=uNvFTaxVtuQ</link>
+      <guid isPermaLink="false">yt:uNvFTaxVtuQ</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:28 +0000</pubDate>
+      <description>أول درون لك وضايع بين إعدادات Betaflight؟ 🔥
+سويت لك إعدادات مسبقة مجانية للمبتدئين، تختار اللي يناسبك وتضغط Apply.
+
+⬇️ رابط الإعدادات المسبقة:
+https://github.com/GyroGhost/gyroghost-presets
+
+📌 طريقة الإضافة في Betaflight:
+1. افتح صفحة Presets
+2. اضغط Preset Sources وبعدها Add
+3. حط الرابط اللي فوق، وفي خانة Branch اكتب:
+main
+4. فعّل المصدر وابحث عن:
+GyroGhost
+5. اختر نسختك، راجع الخيارات، وبعدها A</description>
+    </item>
     <item>
       <title>ريل جديد على Instagram</title>
       <link>https://www.instagram.com/p/DhPtxYppg-r/</link>
@@ -169,22 +189,6 @@
 ‏🎮 3D animation · شرح تعليمي
 
 #fyp #ريس #درون #FPV #fpvracing #droneracing #GyroGhost #الكويت</description>
-    </item>
-    <item>
-      <title>فيديو جديد: Corkscrew</title>
-      <link>https://www.youtube.com/watch?v=KXYo8eRwjLA</link>
-      <guid isPermaLink="false">yt:KXYo8eRwjLA</guid>
-      <pubDate>Wed, 16 Dec 2026 13:18:58 +0000</pubDate>
-      <description>‏Corkscrew 🌀 … تعدّي البوابة وانت تلف حولها
-
-‏Roll كامل وانت ماشي، وتطلع من البوابة الثانية بنفس الخط 🏁
-
-‏كم مرة طحت قبل ما تضبطها؟ 👇
-‏منشن ربعك اللي يطير ريس
-
-‏🎮 3D animation · شرح تعليمي
-
-#ريس #درون #FPV #fpvracing #corkscrew #GyroGhost #الكويت</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
