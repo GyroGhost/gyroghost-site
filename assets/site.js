@@ -8,7 +8,8 @@ const CONFIG = {
   profiles: {
     instagram: 'https://www.instagram.com/bader.fpv/',
     youtube: 'https://www.youtube.com/@bader-fpv',
-    track: 'https://www.instagram.com/bader.fpv/'
+    track: 'https://www.instagram.com/bader.fpv/',
+    short: 'https://www.youtube.com/@bader-fpv/shorts'
   }
 };
 
@@ -146,14 +147,15 @@ function fillFrame(frame, url, color, fallbackHref) {
     frame.appendChild(playButton(color, url || fallbackHref));
   }
 }
-const COLORS = { instagram: '#D6336C', youtube: '#E03A3E', track: '#0E8F86' };
+const COLORS = { instagram: '#D6336C', youtube: '#E03A3E', track: '#0E8F86', short: '#0E8F86' };
 fetch(ROOT + 'content.json', { cache: 'no-cache' })
   .then((r) => r.json())
   .then((data) => {
     const latest = data.latest || {};
     document.querySelectorAll('[data-video]').forEach((card) => {
       const key = card.dataset.video;
-      const url = latest[key] || '';
+      // The Short card falls back to the old track link until the bot fills in latest.short.
+      const url = latest[key] || (key === 'short' ? latest.track : '') || '';
       fillFrame(card.querySelector('.frame'), url, COLORS[key], CONFIG.profiles[key]);
       card.querySelector('.cap').href = url || CONFIG.profiles[key];
     });
