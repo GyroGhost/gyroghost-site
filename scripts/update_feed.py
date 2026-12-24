@@ -108,7 +108,7 @@ def clean_url(url):
 def content_items(data):
     items = []
     latest = data.get("latest", {})
-    labels = {"instagram": "ريل جديد على Instagram", "track": "فيديو جديد من التراك"}
+    labels = {"instagram": "ريل جديد على Instagram", "short": "Short جديد على YouTube"}
     for key, title in labels.items():
         url = (latest.get(key) or "").strip()
         if url:
@@ -164,7 +164,7 @@ def main():
     now = datetime.now(timezone.utc).replace(microsecond=0)
     data = json.loads(CONTENT.read_text(encoding="utf-8"))
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
-    items = content_items(data)
+    items = []
     sources = [("Blog", BLOG_FEED, blog_items)]
     api_ok = False
     if yt_api.key():
@@ -183,6 +183,8 @@ def main():
             items += parser(fetch(url))
         except Exception as err:  # one source failing should not stop the rest
             print(f"{name} feed skipped: {err}")
+    # Content items go last, so a video the YouTube list already has keeps its real title and date.
+    items += content_items(data)
     xml = build(items, state, now)
     old = FEED.read_text(encoding="utf-8") if FEED.exists() else ""
     strip = lambda s: re.sub(r"<lastBuildDate>.*?</lastBuildDate>", "", s)
