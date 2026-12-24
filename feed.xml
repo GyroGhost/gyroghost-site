@@ -6,7 +6,7 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 07:30:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:43:52 +0000</lastBuildDate>
     <item>
       <title>ريل جديد على Instagram</title>
       <link>https://www.instagram.com/p/DhPtxYppg-r/</link>
@@ -14,10 +14,21 @@
       <pubDate>Thu, 24 Dec 2026 07:30:58 +0000</pubDate>
     </item>
     <item>
-      <title>فيديو جديد من التراك</title>
-      <link>https://www.youtube.com/shorts/ncMfp8_LEIA</link>
+      <title>فيديو جديد: شلون توصلك صورة الدرون بدون سلك؟ 👀</title>
+      <link>https://www.youtube.com/watch?v=ncMfp8_LEIA</link>
       <guid isPermaLink="false">yt:ncMfp8_LEIA</guid>
       <pubDate>Thu, 24 Dec 2026 04:36:36 +0000</pubDate>
+      <description>1️⃣ الكاميرا: الضوء يصير كهربا
+2️⃣ الكيبل: يوصّل الإشارة للـ VTX
+3️⃣ الـ VTX: يركّبها على موجة 5.8GHz
+4️⃣ الهوائي: يطلقها بالجو
+5️⃣ الـ Goggles: تفكها وترجعها صورة
+
+💡 ما عندك صورة؟ افحصهم بنفس الترتيب
+
+احفظها لأول درون تركّبه 📌
+
+#FPV #VTX #تعليم #درون #الكويت</description>
     </item>
     <item>
       <title>أداة ESC Guide متاحة الآن في GyroGhost Lab.</title>
