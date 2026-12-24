@@ -6,23 +6,12 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 05:57:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:28:09 +0000</lastBuildDate>
     <item>
-      <title>فيديو جديد: شلون توصلك صورة الدرون بدون سلك؟ 👀</title>
-      <link>https://www.youtube.com/watch?v=ncMfp8_LEIA</link>
+      <title>فيديو جديد من التراك</title>
+      <link>https://www.youtube.com/shorts/ncMfp8_LEIA</link>
       <guid isPermaLink="false">yt:ncMfp8_LEIA</guid>
       <pubDate>Thu, 24 Dec 2026 04:36:36 +0000</pubDate>
-      <description>1️⃣ الكاميرا: الضوء يصير كهربا
-2️⃣ الكيبل: يوصّل الإشارة للـ VTX
-3️⃣ الـ VTX: يركّبها على موجة 5.8GHz
-4️⃣ الهوائي: يطلقها بالجو
-5️⃣ الـ Goggles: تفكها وترجعها صورة
-
-💡 ما عندك صورة؟ افحصهم بنفس الترتيب
-
-احفظها لأول درون تركّبه 📌
-
-#FPV #VTX #تعليم #درون #الكويت</description>
     </item>
     <item>
       <title>ريل جديد على Instagram</title>
@@ -31,17 +20,30 @@
       <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
     </item>
     <item>
-      <title>فيديو جديد من التراك</title>
-      <link>https://www.youtube.com/shorts/iHfKc9e3hzc</link>
-      <guid isPermaLink="false">yt:iHfKc9e3hzc</guid>
-      <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
-    </item>
-    <item>
       <title>أداة ESC Guide متاحة الآن في GyroGhost Lab.</title>
       <link>https://gyroghost.com/#updates</link>
       <guid isPermaLink="false">update:9c640438133e</guid>
       <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
       <description>ESC Guide is now live in GyroGhost Lab.</description>
+    </item>
+    <item>
+      <title>فيديو جديد: سباق الأشباح 👻 نفس السرعة، بس الخط يختلف</title>
+      <link>https://www.youtube.com/watch?v=iHfKc9e3hzc</link>
+      <guid isPermaLink="false">yt:iHfKc9e3hzc</guid>
+      <pubDate>Wed, 23 Dec 2026 04:50:44 +0000</pubDate>
+      <description>درونين بنفس السرعة بالضبط
+واحد يلصق بالعلم ❤️ والثاني يوسّع 💙
+
+منو يوصل أول؟ وبكم؟ 👇
+اكتب توقعك قبل لا تطلع النتيجة
+
+خط ضيق = مسافة أقل = لفة أسرع ⏱️
+
+ارسلها لربعك اللي دايم يوسّع 😂
+
+🎮 3D · سباق الأشباح #1
+
+#FPV #FPVRacing #DroneRacing #درون #الكويت</description>
     </item>
     <item>
       <title>فيديو جديد: Sideways Power Loop</title>
