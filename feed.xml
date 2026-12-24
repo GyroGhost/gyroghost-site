@@ -6,7 +6,24 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 10:13:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:57:47 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: شلون توصلك صورة الدرون بدون سلك؟ 👀</title>
+      <link>https://www.youtube.com/watch?v=ncMfp8_LEIA</link>
+      <guid isPermaLink="false">yt:ncMfp8_LEIA</guid>
+      <pubDate>Thu, 24 Dec 2026 04:36:36 +0000</pubDate>
+      <description>1️⃣ الكاميرا: الضوء يصير كهربا
+2️⃣ الكيبل: يوصّل الإشارة للـ VTX
+3️⃣ الـ VTX: يركّبها على موجة 5.8GHz
+4️⃣ الهوائي: يطلقها بالجو
+5️⃣ الـ Goggles: تفكها وترجعها صورة
+
+💡 ما عندك صورة؟ افحصهم بنفس الترتيب
+
+احفظها لأول درون تركّبه 📌
+
+#FPV #VTX #تعليم #درون #الكويت</description>
+    </item>
     <item>
       <title>ريل جديد على Instagram</title>
       <link>https://www.instagram.com/p/DhKiEbxxjQI/</link>
@@ -155,33 +172,6 @@
 ‏🎮 3D animation · شرح تعليمي
 
 #ريس #درون #FPV #fpvracing #corkscrew #GyroGhost #الكويت</description>
-    </item>
-    <item>
-      <title>فيديو جديد: أسهل طريقة تحدّث فيها الريموت | EdgeTX</title>
-      <link>https://www.youtube.com/watch?v=gwuk9DaG4fA</link>
-      <guid isPermaLink="false">yt:gwuk9DaG4fA</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:35 +0000</pubDate>
-      <description>⏱️ الفهرس:
--النسخة الاحتياطية
--تنزيل الملفات
--عملية البوت لودر
--المسار الأول
--المسار الثاني
--التأكد من النسخة
-
-
-🔗 رابط التحديث:
-https://buddy.edgetx.org
-
-📖 دليل تحديث الريموتات الجديدة:
-https://manual.edgetx.org/installing-and-updating-edgetx/updating-your-stm32h7-radio
-
-⚠️ ملاحظات مهمة:
-• سوّ نسخة احتياطية لكرت الذاكرة قبل أي تحديث
-• استخدم كيبل USB-A إلى USB-C
-• لا تفصل الكيبل أثناء التحديث
-
-أي </description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
