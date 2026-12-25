@@ -6,7 +6,22 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 10:11:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:49:15 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: الـ VTX ما ضعف.. الجدار أكل إشارتك 🧱</title>
+      <link>https://www.youtube.com/watch?v=XVQiuz35ApI</link>
+      <guid isPermaLink="false">yt:XVQiuz35ApI</guid>
+      <pubDate>Fri, 25 Dec 2026 15:00:35 +0000</pubDate>
+      <description>كل ما نزلت وراه، التشويش يزيد.
+
+جزء من الموجة يمتصه الجدار، وجزء يرده، واللي يعبر ضعيف، فالتشويش يغلب.
+
+الحل: ارتفع لين تشوف درونك، وترجع الصورة.
+
+شنو أكثر شي يقطع عليك؟ جدار، شجر، ولا بنايات؟ 👇
+
+#درون #الكويت #تعليم #fpv #vtx</description>
+    </item>
     <item>
       <title>ريل جديد على Instagram</title>
       <link>https://www.instagram.com/p/DhXZ-Osxa7D/</link>
@@ -176,28 +191,6 @@ GyroGhost
 الأرقام اللي بالفيديو تقريبية، وتختلف حسب الدرون والمحركات.
 
 انت على</description>
-    </item>
-    <item>
-      <title>فيديو جديد: ليش الدرون ما يشتغل؟ 8 أسباب وعلاجها | عيادة FPV</title>
-      <link>https://www.youtube.com/watch?v=W68SVYVnTg8</link>
-      <guid isPermaLink="false">yt:W68SVYVnTg8</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:29 +0000</pubDate>
-      <description>لوصف:
-
-شبكت البطارية، وفتحت السويتش… وما صار شي؟ 🤔
-
-في أول حلقة من «عيادة FPV» نفحص أشهر مشكلة تواجه أي طيار: الدرون موراضي يشتغل.
-
-بتتعلم كيف تخلي Betaflight يقولك السبب مباشرة على شاشة النظارة، وبعدين نمر على ٨ أسباب وعلاج كل واحد منها.
-
-🩺 لا تخمّن، خل Betaflight يقولك.
-
-⏱️ محتوى الحلقة:
-00:00 المقدمة
-00:24 نشط ميزة اسباب عدم التشغيل
-01:23 الثروتل مرتفع
-01:38 ميلان الدرون 
-02:03 الريسيفر مو مرتب</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
