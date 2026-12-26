@@ -6,7 +6,32 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 22:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:16:12 +0000</lastBuildDate>
+    <item>
+      <title>ريل جديد على Instagram</title>
+      <link>https://www.instagram.com/p/DhZ-zPMRAwk/</link>
+      <guid isPermaLink="false">instagram:https://www.instagram.com/p/DhZ-zPMRAwk/</guid>
+      <pubDate>Sat, 26 Dec 2026 11:16:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>فيديو جديد: عبارة وحدة تشبك ريموتك بكل دروناتك 🔗</title>
+      <link>https://www.youtube.com/watch?v=CBb3ZjQ2e-8</link>
+      <guid isPermaLink="false">yt:CBb3ZjQ2e-8</guid>
+      <pubDate>Sat, 26 Dec 2026 07:25:56 +0000</pubDate>
+      <description>كل ما ركّبت Receiver جديد تسوي Bind من أول؟ 🎮
+
+الـ Binding Phrase عبارة سرية تختارها إنت.
+تحط نفس العبارة بالريموت والـ Receiver، ويشبكون مع بعض بروحهم ✅
+
+بالفيديو: شلون تنزّله بريموتك 👆
+
+⚠️ لا تعطي عبارتك لأحد، ولا تختار شي سهل مثل 1234
+
+📌 احفظ الفيديو لأول Receiver تركّبه
+عندك سؤال؟ اكتبه بالتعليقات 👇
+
+#ELRS #ExpressLRS #FPV #درون #EdgeTX</description>
+    </item>
     <item>
       <title>فيديو جديد: الـ VTX ما ضعف.. الجدار أكل إشارتك 🧱</title>
       <link>https://www.youtube.com/watch?v=XVQiuz35ApI</link>
@@ -21,12 +46,6 @@
 شنو أكثر شي يقطع عليك؟ جدار، شجر، ولا بنايات؟ 👇
 
 #درون #الكويت #تعليم #fpv #vtx</description>
-    </item>
-    <item>
-      <title>ريل جديد على Instagram</title>
-      <link>https://www.instagram.com/p/DhXZ-Osxa7D/</link>
-      <guid isPermaLink="false">instagram:https://www.instagram.com/p/DhXZ-Osxa7D/</guid>
-      <pubDate>Fri, 25 Dec 2026 10:11:51 +0000</pubDate>
     </item>
     <item>
       <title>فيديو جديد: لا تصدّق الذكاء الاصطناعي… قبل لا تختبره 🤖🚁</title>
@@ -173,24 +192,6 @@ GyroGhost
       <link>https://www.youtube.com/watch?v=itl_Fm0n9E4</link>
       <guid isPermaLink="false">yt:itl_Fm0n9E4</guid>
       <pubDate>Sun, 20 Dec 2026 09:00:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>فيديو جديد: زاوية الكاميرا تخليك أسرع؟ 🎥⚡</title>
-      <link>https://www.youtube.com/watch?v=4lwzIsvOfwk</link>
-      <guid isPermaLink="false">yt:4lwzIsvOfwk</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:08 +0000</pubDate>
-      <description>كل ما رفعت زاوية الكاميرا، تضطر تميّل الدرون قدام أكثر عشان يظل الأفق بالنص في الجوقل.
-وهالميلان يحوّل قوة المحركات لسرعة قدام… بس تحتاج تزيد الثروتل عشان ما ينزل الدرون.
-
-📐 15° ← هادية، وبداية ممتازة للمبتدئين
-📐 30° ← أسرع بنفس حركة العصي
-📐 45° ← سرعة عالية وتحتاج ثروتل أكثر
-
-💡 نصيحة: ابدأ من 10 إلى 15 درجة، وزيد 5 درجات كل مرة
-
-الأرقام اللي بالفيديو تقريبية، وتختلف حسب الدرون والمحركات.
-
-انت على</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
