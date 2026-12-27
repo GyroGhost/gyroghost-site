@@ -208,58 +208,6 @@ function startTicker(items) {
   }, 5000);
 }
 
-/* ---------- articles: newest 3 posts from the Blogger feed ---------- */
-const BLOG_FEED = 'https://baderfpv.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=3&callback=ggArticles';
-// Articles with a full page on this site, newest first. Add new ones at the top.
-// "blogger" is the path of the same post on Blogger, if it was published there too.
-const SITE_ARTICLES = [
-  { date: '2026-12-27', href: '/articles/sd-cards-fpv/', title: 'بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟' },
-  { date: '2026-12-27', href: '/articles/analog-dji-goggles/', title: 'تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟',
-    blogger: '/2026/12/analog-dji-goggles.html' }
-];
-// Some posts have no title in Blogger, so fall back to the first heading or the first line of the post.
-function postTitle(e) {
-  const t = ((e.title && e.title.$t) || '').trim();
-  if (t) return t;
-  const html = (e.content && e.content.$t) || (e.summary && e.summary.$t) || '';
-  const doc = new DOMParser().parseFromString(html, 'text/html');
-  const h = doc.querySelector('h1, h2, h3, h4');
-  let text = ((h && h.textContent) || doc.body.textContent || '').replace(/\s+/g, ' ').trim();
-  if (text.length > 90) text = text.slice(0, 88).replace(/\s+\S*$/, '') + '…';
-  return text;
-}
-window.ggArticles = (data) => {
-  const list = document.getElementById('artsList');
-  const entries = (data && data.feed && data.feed.entry) || [];
-  if (!list || !entries.length) return;
-  const more = LANG === 'en' ? 'Read the article' : 'اقرأ المقال';
-  const items = SITE_ARTICLES.slice();
-  entries.forEach((e) => {
-    const link = (e.link || []).find((l) => l.rel === 'alternate');
-    if (!link) return;
-    const title = postTitle(e), path = new URL(link.href).pathname;
-    if (SITE_ARTICLES.some((s) => s.blogger === path || s.title === title)) return;
-    items.push({ date: String((e.published && e.published.$t) || '').slice(0, 10), href: link.href, title, ext: true });
-  });
-  items.sort((x, y) => y.date.localeCompare(x.date));
-  list.textContent = '';
-  items.slice(0, 3).forEach((it) => {
-    const attrs = { class: 'art', href: it.href };
-    if (it.ext) { attrs.target = '_blank'; attrs.rel = 'noopener'; }
-    list.appendChild(el('a', attrs, [
-      el('span', { class: 'art-date', text: it.date }),
-      el('b', { dir: 'rtl', text: it.title }),
-      el('span', { class: 'art-more', text: more })
-    ]));
-  });
-};
-if (document.getElementById('artsList')) {
-  const sc = document.createElement('script');
-  sc.src = BLOG_FEED;
-  sc.async = true;
-  document.body.appendChild(sc);
-}
-
 /* ---------- assistant ---------- */
 const fab = document.getElementById('chatFab');
 const panel = document.getElementById('chatPanel');
