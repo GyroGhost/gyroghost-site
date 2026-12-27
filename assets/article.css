@@ -1,0 +1,20 @@
+/* article pages under /articles/ */
+.post{max-width:800px;margin:28px auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,40px);font-size:17px;line-height:1.9;overflow-wrap:break-word}
+.post h1{font-size:clamp(27px,5vw,40px);line-height:1.4;margin:10px 0 6px}
+.post .meta{margin:0 0 22px;font-size:14px;color:var(--muted)}
+.post h2{margin:38px 0 14px;font-size:clamp(21px,3.4vw,26px);line-height:1.5;border-right:5px solid var(--accent);padding-right:12px}
+.post p{margin:0 0 16px}
+.post p a,.post li a,.post .note a{color:#C22A2E;font-weight:500}
+.post img{height:auto;border-radius:16px;margin:0 auto 24px}
+.post img.wide{width:100%}
+.post img.tall{width:min(100%,560px);border:1px solid var(--line)}
+.post ul,.post ol{margin:0 0 18px;padding:0 24px 0 0}
+.post li{margin-bottom:8px}
+.post .src{padding:0 0 0 24px;text-align:left}
+.tbl{overflow-x:auto;margin:0 0 22px}
+.tbl table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.7}
+.tbl th,.tbl td{padding:10px;border:1px solid var(--line);text-align:right;vertical-align:top}
+.tbl th{background:var(--accent);color:#fff}
+.tbl tbody tr:nth-child(odd){background:var(--bg)}
+.note{background:#FDECEC;border:1px solid #F7D4D5;border-radius:12px;padding:14px 16px;margin:0 0 18px}
+@media (max-width:560px){.tbl table{font-size:14px;line-height:1.6}.tbl th,.tbl td{padding:8px 7px}}

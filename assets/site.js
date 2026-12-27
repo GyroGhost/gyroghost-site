@@ -210,6 +210,10 @@ function startTicker(items) {
 
 /* ---------- articles: newest 3 posts from the Blogger feed ---------- */
 const BLOG_FEED = 'https://baderfpv.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=3&callback=ggArticles';
+// Blog posts that also have a full page on this site: Blogger path -> page here.
+const SITE_ARTICLES = {
+  '/2026/12/analog-dji-goggles.html': '/articles/analog-dji-goggles/'
+};
 // Some posts have no title in Blogger, so fall back to the first heading or the first line of the post.
 function postTitle(e) {
   const t = ((e.title && e.title.$t) || '').trim();
@@ -230,7 +234,10 @@ window.ggArticles = (data) => {
   entries.forEach((e) => {
     const link = (e.link || []).find((l) => l.rel === 'alternate');
     if (!link) return;
-    const a = el('a', { class: 'art', href: link.href, target: '_blank', rel: 'noopener' }, [
+    const local = SITE_ARTICLES[new URL(link.href).pathname];
+    const attrs = local ? { class: 'art', href: local }
+                        : { class: 'art', href: link.href, target: '_blank', rel: 'noopener' };
+    const a = el('a', attrs, [
       el('span', { class: 'art-date', text: String((e.published && e.published.$t) || '').slice(0, 10) }),
       el('b', { dir: 'rtl', text: postTitle(e) }),
       el('span', { class: 'art-more', text: more })

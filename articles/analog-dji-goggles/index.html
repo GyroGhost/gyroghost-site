@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟ · GyroGhost</title>
+<meta name="description" content="تشغيل Analog على نظارات DJI دون مستقبل خارجي: ما المتاح لكل نظارة، ومقارنة Visor و Tinkerglass، وأهم المخاطر قبل التركيب.">
+<link rel="canonical" href="https://gyroghost.com/articles/analog-dji-goggles/">
+<meta property="og:title" content="تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟">
+<meta property="og:description" content="تشغيل Analog على نظارات DJI دون مستقبل خارجي: ما المتاح لكل نظارة، ومقارنة Visor و Tinkerglass، وأهم المخاطر قبل التركيب.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gyroghost.com/articles/analog-dji-goggles/">
+<meta property="og:image" content="https://gyroghost.com/articles/analog-dji-goggles/cover.png">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="/feed.xml">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="stylesheet" href="/assets/article.css?v=1">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="/" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+    </div>
+    <nav aria-label="القائمة">
+      <ul>
+        <li><a href="/#about">نبذة عني</a></li>
+        <li><a href="/#tools">الأدوات</a></li>
+        <li><a href="/#services">الخدمات</a></li>
+        <li><a href="/#latest">آخر المستجدات</a></li>
+        <li><a href="/#articles">المقالات</a></li>
+        <li><a href="/#updates">التحديثات</a></li>
+        <li><a href="/#subscribe">النشرة البريدية</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="/#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="post">
+<a class="link" href="/#articles">المقالات</a>
+<h1>تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟</h1>
+<p class="meta">بدر · <time datetime="2026-12-27">27 ديسمبر 2026</time></p>
+<img class="wide" src="cover.png" width="1800" height="1013" alt="تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟">
+<p>حتى وقت قريب، كان من يملك نظارة DJI حديثة ودرون Analog يحتاج نظارة ثانية. اليوم تستطيع بعض هذه النظارات استقبال Analog بتعديل برمجي فقط، دون مستقبل خارجي. لكن التعديلات غير رسمية وما زالت تجريبية، والتركيب الخاطئ قد يعطل النظارة نهائيا.</p>
+<p>القاعدة التي تختصر المقال: <b>نوع نظارتك ورقم إصدارها يحددان ما تستطيع تركيبه، فتأكد منهما قبل أي خطوة.</b></p>
+<h2>الجدول المختصر</h2>
+<div class="tbl"><table><thead><tr><th>النظارة</th><th>المشروع الأبرز</th><th>الوضع الحالي</th></tr></thead><tbody><tr><td><bdi dir="ltr">DJI Goggles 3</bdi></td><td>Visor أو Tinkerglass</td><td>متاح للجميع في مرحلة Beta</td></tr><tr><td><bdi dir="ltr">DJI Goggles N3</bdi></td><td>OpenN3Display</td><td>متاح وتجريبي، على الإصدار <bdi dir="ltr">01.00.0900</bdi> فقط</td></tr><tr><td><bdi dir="ltr">DJI Goggles 2</bdi></td><td>HaloOS</td><td>ميزة Analog ما زالت في نسخة الاختبار</td></tr><tr><td><bdi dir="ltr">DJI Goggles Integra</bdi></td><td>HaloOS</td><td>لدى المختبرين فقط</td></tr><tr><td><bdi dir="ltr">DJI FPV Goggles V2</bdi></td><td>مشروع مفتوح المصدر</td><td>غير صالح للطيران حتى الآن</td></tr></tbody></table></div>
+<h2>كيف تستقبل النظارة Analog دون قطعة إضافية؟</h2>
+<p>لا توجد داخل هذه النظارات شريحة مخصصة لاستقبال Analog. ما فعله المطورون هو التحكم في الراديو الموجود أصلا، ثم أخذ الإشارة الخام وتحويلها إلى صورة بالبرمجة. تسمى هذه الطريقة <bdi dir="ltr">Software-Defined Radio</bdi>.</p>
+<p>تخيل أن الراديو هو الأذن، وأن البرنامج هو من يفهم اللغة. أذن النظارة كانت تسمع الإشارة، والتعديل علمها لغة Analog.</p>
+<img class="tall" src="how-it-works.png" width="1800" height="1644" alt="أربع خطوات: الدرون يرسل إشارة Analog، راديو النظارة يلتقطها، التعديل يحولها إلى صورة، ثم تظهر على شاشات النظارة" loading="lazy">
+<h2><bdi dir="ltr">Goggles 3</bdi>: هل تختار Visor أم Tinkerglass؟</h2>
+<p>هذه النظارة لديها أكثر الخيارات نضجا. <a href="https://visor.technology/" target="_blank" rel="noopener">Visor</a> مدفوع ومغلق المصدر، و<a href="https://github.com/tinkerglass-org/tinkerglass" target="_blank" rel="noopener">Tinkerglass</a> مجاني ومفتوح المصدر. وكلاهما يعمل على الإصدار <bdi dir="ltr">01.00.1600</bdi>.</p>
+<div class="tbl"><table><thead><tr><th>المقارنة</th><th>Visor</th><th>Tinkerglass</th></tr></thead><tbody><tr><td>السعر</td><td>60 دولارا للنظارة الأولى، و50 لكل نظارة إضافية على الحساب نفسه</td><td>مجاني</td></tr><tr><td>المصدر</td><td>مغلق</td><td>مفتوح</td></tr><tr><td>التركيب</td><td>يحتاج حسابا واتصالا بخدمة Visor</td><td>من متصفح Chrome أو Edge</td></tr><tr><td>تجربة مؤقتة</td><td>لم أجد ما يؤكدها</td><td>نعم، وتزول بإعادة تشغيل النظارة</td></tr></tbody></table></div>
+<p>أنصح بالبدء بـ Tinkerglass لأنك تستطيع تجربته مؤقتا دون أن تدفع شيئا. أما Visor فيناسب من يريد منتجا مدفوعا مع دعم من مطوريه.</p>
+<h2>كم يبلغ التأخير؟</h2>
+<p>لا يوجد رقم واحد متفق عليه، لأن طريقة القياس تختلف من شخص إلى آخر:</p>
+<ul><li><b>Visor:</b> من 15 إلى <bdi dir="ltr">20 ms</bdi> في <a href="https://www.fpvknowitall.com/dji-goggles-3-analog-mods-info-brief/" target="_blank" rel="noopener">اختبارات مستقلة</a>، وسجل <a href="https://aviatory.org/articles/dji-goggles-3-analog-mod-visor" target="_blank" rel="noopener">قياس آخر</a> <bdi dir="ltr">28 ms</bdi> للإطار كاملا.</li><li><b>Tinkerglass:</b> قاس <a href="https://github.com/tinkerglass-org/tinkerglass-mod-analog" target="_blank" rel="noopener">المطور</a> نحو <bdi dir="ltr">27 ms</bdi> في نسخة مبكرة، ثم ذكر <a href="https://www.fpvknowitall.com/dji-goggles-3-analog-mods-info-brief/" target="_blank" rel="noopener">تحديث لاحق</a> نحو <bdi dir="ltr">21 ms</bdi>.</li></ul>
+<p>وثبات التأخير مهم مثل متوسطه. مع Visor قد يتغير التأخير أكثر عندما تضعف الإشارة، بينما يبقى ثابتا في نظارات Analog التقليدية.</p>
+<h2><bdi dir="ltr">Goggles N3</bdi></h2>
+<p>يعمل <a href="https://github.com/nitinbngowda/OpenN3Display" target="_blank" rel="noopener">OpenN3Display</a> على الإصدار <bdi dir="ltr">01.00.0900</bdi> فقط، ويحتاج كمبيوتر بنظام Windows.</p>
+<div class="note"><b>لا تحدث النظارة:</b> الإصدار <bdi dir="ltr">01.00.1000</bdi> وما بعده يغلق المدخل الذي يعتمد عليه المشروع. إذا كنت تنوي التجربة، فابق على إصدارك الحالي.</div>
+<h2><bdi dir="ltr">Goggles 2</bdi> و Integra</h2>
+<p>بدأت النسخة العامة من <a href="https://halo.racecopter.io/" target="_blank" rel="noopener">HaloOS</a> في ديسمبر 2026 بميزات مثل <bdi dir="ltr">Head Tracking</bdi> وإدخال HDMI. لكن موقع المشروع ما زال يضع استقبال Analog ضمن نسخة الاختبار، ويقول إنه سيصل مع الإصدار العام القادم. لذلك لا تركبها اليوم من أجل Analog وحده.</p>
+<h2><bdi dir="ltr">FPV Goggles V2</bdi></h2>
+<p>ظهر <a href="https://fpvtopia.com/news/new-open-source-project-gets-analog-video-working-on-dji-fpv-goggles-v2s-internal-radio/" target="_blank" rel="noopener">مشروع</a> يستقبل Analog بالراديو الداخلي، لكن الصورة بالأبيض والأسود وفيها ضوضاء وتقطع، والمطور نفسه يقول إنها غير صالحة للطيران. الحل العملي لهذه النظارة ما زال مستقبل Analog خارجيا.</p>
+<h2>ما الذي قد يحدث لنظارتك؟</h2>
+<ul><li><b>تعطل كامل:</b> قد يفشل التركيب وتصبح النظارة غير قابلة للاستخدام، ولا أحد يضمن إصلاحها.</li><li><b>الضمان:</b> قد يتأثر ضمان DJI، حتى بعد إزالة التعديل.</li><li><b>التحديثات:</b> قد يغلق أي تحديث من DJI الثغرة التي يعتمد عليها التعديل.</li></ul>
+<h2>ست خطوات قبل التركيب</h2>
+<ol><li>تأكد من رقم إصدار النظارة، وقارنه بالإصدار المطلوب في صفحة المشروع.</li><li>اقرأ تعليمات الإزالة قبل تعليمات التركيب.</li><li>ابدأ بالتركيب المؤقت إذا كان المشروع يوفره.</li><li>لا تركب مشروعين معا، وأزل الأول بالكامل قبل تجربة الثاني.</li><li>جرب على الأرض مدة كافية قبل أول طيران.</li><li>لا تحدث النظارة قبل أن يؤكد المطور أن التحديث آمن.</li></ol>
+<img class="tall" src="before-install.png" width="1800" height="1811" alt="ست خطوات قبل تركيب التعديل، مع تنبيه بأن النظارة قد تتعطل نهائيا" loading="lazy">
+<h2>الخلاصة</h2>
+<p>إذا كانت لديك <bdi dir="ltr">Goggles 3</bdi> ودرون Analog وتتقبل المخاطرة، فابدأ بالتجربة المؤقتة في Tinkerglass. وإذا كانت لديك N3 فتأكد من الإصدار أولا، أما <bdi dir="ltr">Goggles 2</bdi> و Integra فانتظر الإصدار العام. وإن كنت تملك نظارة Analog جيدة، فلا أرى سببا لشراء نظارة DJI من أجل هذه الميزة وحدها.</p>
+<p>لم أجرب هذه التعديلات بنفسي، والمعلومات صحيحة حتى 27 ديسمبر 2026. المشاريع تتغير بسرعة، فراجع صفحة المشروع قبل التركيب.</p>
+<p>هل جربت Analog على نظارة DJI؟ شاركنا طراز النظارة والمشروع الذي استخدمته في مجتمع <a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">FPV Arabia على Discord</a>.</p>
+<h2>المصادر</h2>
+<ul class="src" dir="ltr"><li><a href="https://oscarliang.com/dji-goggles-mods/" target="_blank" rel="noopener">Oscar Liang: Every Analog Mod for DJI Goggles</a></li><li><a href="https://oscarliang.com/dji-goggles-3-visor-analog-review/" target="_blank" rel="noopener">Oscar Liang: Visor Analog Review</a></li><li><a href="https://github.com/tinkerglass-org/tinkerglass" target="_blank" rel="noopener">Tinkerglass</a></li><li><a href="https://github.com/tinkerglass-org/tinkerglass-mod-analog" target="_blank" rel="noopener">Tinkerglass: Analog mod</a></li><li><a href="https://github.com/nitinbngowda/OpenN3Display" target="_blank" rel="noopener">OpenN3Display</a></li><li><a href="https://halo.racecopter.io/" target="_blank" rel="noopener">HaloOS</a></li><li><a href="https://www.fpvknowitall.com/dji-goggles-3-analog-mods-info-brief/" target="_blank" rel="noopener">FPV Know-It-All: DJI Goggles mods info brief</a></li><li><a href="https://aviatory.org/articles/dji-goggles-3-analog-mod-visor" target="_blank" rel="noopener">Aviatory: Visor plugin</a></li><li><a href="https://fpvtopia.com/news/new-open-source-project-gets-analog-video-working-on-dji-fpv-goggles-v2s-internal-radio/" target="_blank" rel="noopener">FPVtopia: Goggles V2 analog project</a></li></ul>
+<div class="note"><b>للأمانة العلمية:</b> انطلقت فكرة هذا المقال من دليل <a href="https://oscarliang.com/dji-goggles-mods/" target="_blank" rel="noopener">Oscar Liang</a> لتعديلات Analog على نظارات DJI، ومنه أخذت شرح طريقة العمل ومعظم التحذيرات، ومن مراجعته لـ Visor ملاحظة ثبات التأخير. المقال ليس ترجمة له، بل كتبته بترتيب مختلف، وراجعت حالة المشاريع والإصدارات المطلوبة في صفحات المشاريع ومصادر أخرى.</div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · بدر</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@bader.fpv" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
