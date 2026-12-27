@@ -6,7 +6,34 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 11:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:56:40 +0000</lastBuildDate>
+    <item>
+      <title>مقال جديد: تشغيل Analog على نظارات DJI، ما المتاح وما المخاطر؟</title>
+      <link>https://gyroghost.com/articles/analog-dji-goggles/</link>
+      <guid isPermaLink="false">update:faf7d93227d4</guid>
+      <pubDate>Sun, 27 Dec 2026 10:56:40 +0000</pubDate>
+      <description>New article (Arabic): Analog on DJI goggles, what works and what are the risks?</description>
+    </item>
+    <item>
+      <title>مقال جديد: تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟</title>
+      <link>https://baderfpv.blogspot.com/2026/12/analog-dji-goggles.html</link>
+      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-6753512117774287710</guid>
+      <pubDate>Sun, 27 Dec 2026 10:49:50 +0000</pubDate>
+      <description>حتى وقت قريب، كان من يملك نظارة DJI حديثة ودرون Analog يحتاج نظارة ثانية. اليوم تستطيع بعض هذه النظارات استقبال Analog بتعديل برمجي فقط، دون مستقبل خارجي. لكن التعديلات غير رسمية وما زالت تجريبية، والتركيب الخاطئ قد يعطل النظارة نهائيا. القاعدة التي تختصر المقال: نوع نظارتك ورقم إصدارها يحددان ما تستطيع تركيبه، فتأكد منهما قبل أي خطوة. الجدول المختصر النظارة المشروع الأبرز الوضع الحالي DJI Goggles</description>
+    </item>
+    <item>
+      <title>فيديو جديد: ركّبت البطارية ونسيت الهوائي؟ 🔥</title>
+      <link>https://www.youtube.com/watch?v=oE6K_cmEn8E</link>
+      <guid isPermaLink="false">yt:oE6K_cmEn8E</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:35 +0000</pubDate>
+      <description>أغلب الموجة ما تلقى مكان تطلع منه، فترجع على الـ VTX، وأغلبها يصير حرارة. وممكن يحترق بثواني.
+
+القاعدة: الهوائي أول، البطارية بعدين.
+
+صارت لك؟ 👇
+
+#درون #الكويت #تعليم #fpv #vtx</description>
+    </item>
     <item>
       <title>ريل جديد على Instagram</title>
       <link>https://www.instagram.com/p/DhZ-zPMRAwk/</link>
@@ -188,12 +215,6 @@ GyroGhost
 #fyp #FPV #درون #فري_ستايل #FPVFreestyle #KnifeEdge #GyroGhost #الكويت</description>
     </item>
     <item>
-      <title>فيديو جديد: المادول الخارجي</title>
-      <link>https://www.youtube.com/watch?v=itl_Fm0n9E4</link>
-      <guid isPermaLink="false">yt:itl_Fm0n9E4</guid>
-      <pubDate>Sun, 20 Dec 2026 09:00:07 +0000</pubDate>
-    </item>
-    <item>
       <title>مقال جديد: Betaflight 2026.12</title>
       <link>https://baderfpv.blogspot.com/2026/12/betaflight-2026.html</link>
       <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-3058789530204106399</guid>
@@ -255,13 +276,6 @@ GyroGhost
       <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-8389597964498532449</guid>
       <pubDate>Thu, 25 Jun 2026 05:33:48 +0000</pubDate>
       <description>أفضل إعدادات للـ Tiny Whoop في Betaflight وBluejay وRadio تتمتع الـ Tiny Whoops بشعبية كبيرة بين طياري FPV نظرا لحجمها الصغير وقدرتها على الحركة، مما يجعلها مثالية للطيران الداخلي والأماكن الضيقة. ولكن يتطلب الحصول على أفضل أداء للـ Tiny Whoop ضبطا دقيقا لإعدادات مختلفة في Betaflight وBluejay وFPV وجهاز الراديو في هذا البرنامج التعليمي، سأرشدك خلال الإعدادات المثالية لمساعدتك في الحصول على أقصى اس</description>
-    </item>
-    <item>
-      <title>مقال جديد: كيفية إعداد مفاتيح الريموت الخاص ببرنامج EdgeTX</title>
-      <link>https://baderfpv.blogspot.com/2026/06/mixes-edgetx-sticks-mixes-fpv.html</link>
-      <guid isPermaLink="false">blog:tag:blogger.com,1999:blog-4226001595891472912.post-7919087010307976746</guid>
-      <pubDate>Tue, 16 Jun 2026 19:14:46 +0000</pubDate>
-      <description>كيفية إعداد المفاتيح في Mixes على EdgeTX إذا كنت تستخدم EdgeTX، فإن إعداد sticks وswitches على Mixes أمر ضروري لطيران طائرة FPV. هذا الدليل سيرشدك خلال العملية خطوة بخطوة. الدخول إلى صفحة Mixes: أفتح صفحة Mixes على راديو EdgeTX هنا يمكنك تعيين control sticks و switches على القنوات المختلفة التي يستخدمها FC قم بتشغيل راديو EdgeTX : من الشاشة الرئيسية ، اضغط على زر Model . انتقل إلى علامة " Mixes " </description>
     </item>
   </channel>
 </rss>
