@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كل السرعات في FPV: ما الفرق بينها؟ · GyroGhost</title>
+<meta name="description" content="ما الفرق بين Packet Rate و Baud Rate و PID Loop و DShot و PWM Frequency؟ شرح مبسط لكل سرعة، مع جدول واحد يجمعها.">
+<link rel="canonical" href="https://gyroghost.com/articles/fpv-speeds/">
+<meta property="og:title" content="كل السرعات في FPV: ما الفرق بينها؟">
+<meta property="og:description" content="ما الفرق بين Packet Rate و Baud Rate و PID Loop و DShot و PWM Frequency؟ شرح مبسط لكل سرعة، مع جدول واحد يجمعها.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gyroghost.com/articles/fpv-speeds/">
+<meta property="og:image" content="https://gyroghost.com/articles/fpv-speeds/cover.png">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="/feed.xml">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="stylesheet" href="/assets/article.css?v=1">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="/" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+    </div>
+    <nav aria-label="القائمة">
+      <ul>
+        <li><a href="/#about">نبذة عني</a></li>
+        <li><a href="/#tools">الأدوات</a></li>
+        <li><a href="/#services">الخدمات</a></li>
+        <li><a href="/#latest">آخر المستجدات</a></li>
+        <li><a href="/#articles">المقالات</a></li>
+        <li><a href="/#updates">التحديثات</a></li>
+        <li><a href="/#subscribe">النشرة البريدية</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="/#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="post">
+<a class="link" href="/articles/">كل المقالات</a>
+<h1>كل السرعات في FPV: ما الفرق بينها؟</h1>
+<p class="meta">بدر · <time datetime="2026-12-27">27 ديسمبر 2026</time></p>
+<img class="wide" src="cover.png" width="1800" height="1013" alt="كل السرعات في FPV: ما الفرق بينها؟">
+<p>كل رقم سرعة تراه في إعدادات الدرون يجيب عن أحد سؤالين: كم مرة في الثانية؟ أو كم bit في الثانية؟ إذا عرفت الفرق بينهما، أصبحت بقية الأرقام سهلة.</p>
+<ul>
+<li><b>Hz</b> تعني عدد مرات التكرار في الثانية، مثل Packet Rate و PID Loop.</li>
+<li><b>bit في الثانية</b> تعني كمية المعلومات التي تمر في السلك، مثل Baud Rate و DShot.</li>
+</ul>
+<p>سنتتبع الأمر من يدك على عصا التحكم حتى يصل إلى المحرك، ونتعرف على كل سرعة في مكانها.</p>
+<h2>من جهاز التحكم إلى الدرون</h2>
+<h3>Packet Rate</h3>
+<p>هو عدد المرات التي يرسل فيها جهاز التحكم أوامرك إلى الدرون كل ثانية. كلما زاد الرقم وصل الأمر أسرع، لكن المدى يقل.</p>
+<p>يقل المدى لأن المستقبل يحتاج إلى إشارة أقوى ليفهم السرعات العالية. يوضح الجدول الفرق في ExpressLRS على 2.4GHz. كلما ابتعد رقم الحساسية عن الصفر بالسالب، استطاع المستقبل التقاط إشارة أضعف.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Packet Rate</th>
+<th>الوقت بين كل أمر (ms)</th>
+<th>حد الحساسية (dBm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50Hz</td>
+<td>20</td>
+<td><bdi dir="ltr">-115</bdi></td>
+</tr>
+<tr>
+<td>150Hz</td>
+<td>6.7</td>
+<td><bdi dir="ltr">-112</bdi></td>
+</tr>
+<tr>
+<td>250Hz</td>
+<td>4</td>
+<td><bdi dir="ltr">-108</bdi></td>
+</tr>
+<tr>
+<td>500Hz</td>
+<td>2</td>
+<td><bdi dir="ltr">-105</bdi></td>
+</tr>
+<tr>
+<td>F1000</td>
+<td>1</td>
+<td><bdi dir="ltr">-104</bdi></td>
+</tr>
+</tbody>
+</table></div>
+<p>لا تغير Packet Rate أثناء الطيران، لأن <a href="https://www.expresslrs.org/quick-start/transmitters/lua-howto/" target="_blank" rel="noopener">الاتصال ينقطع بين جهاز التحكم والمستقبل</a>.</p>
+<h3>Telemetry Ratio</h3>
+<p>يحدد كم مرة يرسل إليك الدرون معلوماته، مثل جهد البطارية وجودة الإشارة. النسبة 1:64 تعني أن <a href="https://www.expresslrs.org/quick-start/transmitters/lua-howto/" target="_blank" rel="noopener">packet واحدا من كل 64</a> مخصص للمعلومات العائدة، والباقي لأوامرك.</p>
+<h2>داخل الأسلاك</h2>
+<h3>Baud Rate</h3>
+<p>هو سرعة التخاطب بين قطعتين موصولتين بسلك، ويجب أن يتطابق عند الطرفين. الأمر يشبه شخصين يتحدثان: إذا كان أحدهما أسرع من الآخر بكثير، فلن يفهمه.</p>
+<p>ستجده في FPV في مكانين، ولكل منهما رقمه:</p>
+<ul>
+<li><b>بين المستقبل ومتحكم الطيران:</b> الرقم الافتراضي 420000 في <a href="https://www.expresslrs.org/software/user-defines/" target="_blank" rel="noopener">ExpressLRS</a> وفي <a href="https://raw.githubusercontent.com/betaflight/betaflight/2026.12.2/src/main/rx/crsf_protocol.h" target="_blank" rel="noopener">Betaflight 2026.12.2</a>. إذا لم تتحرك القنوات في صفحة Receiver، فاختلاف هذا الرقم <a href="https://georgebridgeman.com/posts/elrs-no-stick-betaflight/" target="_blank" rel="noopener">أحد الأسباب المحتملة</a>.</li>
+<li><b>بين جهاز التحكم ووحدة الإرسال الخارجية:</b> يحدد الرقم هنا أعلى Packet Rate يمكنك اختياره. مع 400K الحد الأقصى هو <a href="https://www.expresslrs.org/quick-start/transmitters/lua-howto/" target="_blank" rel="noopener">250Hz</a>، وإذا أردت 333Hz أو أسرع فعليك رفعه.</li>
+</ul>
+<p>لا يزيد Baud Rate بين المستقبل ومتحكم الطيران المدى ولا يقوي الإشارة، لأنه يخص السلك فقط.</p>
+<h3>DShot</h3>
+<p>هو لغة التخاطب بين متحكم الطيران و ESC، والرقم هو سرعتها. <a href="https://betaflight.com/docs/wiki/guides/current/Dshot" target="_blank" rel="noopener">DShot300 يعني 300 ألف bit في الثانية، و DShot600 ضعفه</a>. طول كل أمر 16 bit، منها 11 لقيمة الخانق.</p>
+<p>الرقم الأعلى لا يجعل المحرك أقوى. اختره بحسب PID Loop، كما سترى في القسم التالي.</p>
+<h2>داخل متحكم الطيران و ESC</h2>
+<h3>Gyro Rate و PID Loop</h3>
+<p>‏Gyro Rate هو <a href="https://oscarliang.com/best-looptime-flight-controller" target="_blank" rel="noopener">عدد مرات قراءة مستشعر الحركة</a> في الثانية، و PID Loop هو عدد مرات حساب التصحيح من هذه القراءات. لذلك لا فائدة من أن يكون PID Loop أسرع من Gyro Rate، لأنه سيعيد الحساب على القراءة نفسها.</p>
+<p>وهذا <a href="https://oscarliang.com/rpm-filter" target="_blank" rel="noopener">رقم DShot المناسب لكل سرعة</a>:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>PID Loop</th>
+<th>DShot</th>
+<th>ملاحظة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.2kHz</td>
+<td>DShot300</td>
+<td>لمستشعر BMI270</td>
+</tr>
+<tr>
+<td>4kHz</td>
+<td>DShot300</td>
+<td></td>
+</tr>
+<tr>
+<td>8kHz</td>
+<td>DShot600</td>
+<td><a href="https://oscarliang.com/overclock-fc-betaflight/" target="_blank" rel="noopener">يزيد الحمل على المعالج</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>PWM Frequency</h3>
+<p>هو عدد المرات التي يقطع فيها ESC الكهرباء عن المحرك ويعيدها في الثانية. لا علاقة له بـ DShot ولا بـ PID Loop، حتى إن تشابهت الأرقام.</p>
+<p>الفرق بين 24kHz و 48kHz في إعدادات BLHeli_32 <a href="https://oscarliang.com/best-blheli-32-settings" target="_blank" rel="noopener">بحسب Oscar Liang</a>:</p>
+<ul>
+<li><b>24kHz:</b> استجابة وعزم وكبح أقوى، ويناسب السباقات. قد يزيد الاهتزاز في بعض الدرونات.</li>
+<li><b>48kHz:</b> طيران أنعم، ويناسب أغلب استخدامات freestyle و cinematic. في المقابل يكون الكبح أضعف.</li>
+</ul>
+<h2>كل السرعات في جدول واحد</h2>
+<p>الرقم الأعلى ليس دائما الأفضل، والأهم أن يناسب قطعك وأسلوب طيرانك.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>السرعة</th>
+<th>بين ماذا وماذا؟</th>
+<th>ماذا تعني؟</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Packet Rate</td>
+<td>جهاز التحكم والمستقبل</td>
+<td>عدد الأوامر في الثانية</td>
+<td>250Hz</td>
+</tr>
+<tr>
+<td>Telemetry Ratio</td>
+<td>المستقبل وجهاز التحكم</td>
+<td>نسبة المعلومات العائدة</td>
+<td><bdi dir="ltr">1:64</bdi></td>
+</tr>
+<tr>
+<td>Baud Rate</td>
+<td>المستقبل ومتحكم الطيران</td>
+<td>عدد bit في الثانية</td>
+<td>420000</td>
+</tr>
+<tr>
+<td>Gyro Rate</td>
+<td>المستشعر ومتحكم الطيران</td>
+<td>عدد القراءات في الثانية</td>
+<td>8kHz</td>
+</tr>
+<tr>
+<td>PID Loop</td>
+<td>داخل متحكم الطيران</td>
+<td>عدد التصحيحات في الثانية</td>
+<td>4kHz</td>
+</tr>
+<tr>
+<td>DShot</td>
+<td>متحكم الطيران و ESC</td>
+<td>عدد bit في الثانية</td>
+<td>DShot300</td>
+</tr>
+<tr>
+<td>PWM Frequency</td>
+<td>‏ESC والمحرك</td>
+<td>عدد مرات تقطيع الكهرباء في الثانية</td>
+<td>48kHz</td>
+</tr>
+</tbody>
+</table></div>
+<h2>المصادر</h2>
+<ul>
+<li>ExpressLRS: <a href="https://www.expresslrs.org/quick-start/transmitters/lua-howto/" target="_blank" rel="noopener">شرح إعدادات Lua</a> و<a href="https://expresslrs.org/info/signal-health/" target="_blank" rel="noopener">جدول الحساسية</a> و<a href="https://www.expresslrs.org/software/user-defines/" target="_blank" rel="noopener">القيمة الافتراضية لـ Baud Rate</a></li>
+<li>Betaflight: <a href="https://betaflight.com/docs/wiki/guides/current/Dshot" target="_blank" rel="noopener">شرح DShot</a> و<a href="https://raw.githubusercontent.com/betaflight/betaflight/2026.12.2/src/main/rx/crsf_protocol.h" target="_blank" rel="noopener">ملف CRSF في إصدار 2026.12.2</a></li>
+<li>Oscar Liang: <a href="https://oscarliang.com/best-looptime-flight-controller" target="_blank" rel="noopener">Looptime</a> و<a href="https://oscarliang.com/rpm-filter" target="_blank" rel="noopener">RPM Filter</a> و<a href="https://oscarliang.com/best-blheli-32-settings" target="_blank" rel="noopener">إعدادات BLHeli_32</a> و<a href="https://oscarliang.com/overclock-fc-betaflight/" target="_blank" rel="noopener">الحمل على المعالج</a></li>
+<li>George Bridgeman: <a href="https://georgebridgeman.com/posts/elrs-no-stick-betaflight/" target="_blank" rel="noopener">تجربة مشكلة توقف القنوات مع ELRS</a></li>
+</ul>
+<p>الوقت بين كل أمر وآخر محسوب من Packet Rate ‏(1000 ÷ Hz).</p>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · بدر</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@bader.fpv" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
