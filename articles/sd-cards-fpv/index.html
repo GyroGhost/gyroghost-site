@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟ · GyroGhost</title>
+<meta name="description" content="أي بطاقة ذاكرة تناسب DJI O4 ونظارات HDZero وأجهزة EdgeTX و Blackbox؟ جدول مختصر، وشرح رموز البطاقة، وحل مشكلة Betaflight مع SDXC.">
+<link rel="canonical" href="https://gyroghost.com/articles/sd-cards-fpv/">
+<meta property="og:title" content="بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟">
+<meta property="og:description" content="أي بطاقة ذاكرة تناسب DJI O4 ونظارات HDZero وأجهزة EdgeTX و Blackbox؟ جدول مختصر، وشرح رموز البطاقة، وحل مشكلة Betaflight مع SDXC.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gyroghost.com/articles/sd-cards-fpv/">
+<meta property="og:image" content="https://gyroghost.com/articles/sd-cards-fpv/cover.png">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="/feed.xml">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="stylesheet" href="/assets/article.css?v=1">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="/" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+    </div>
+    <nav aria-label="القائمة">
+      <ul>
+        <li><a href="/#about">نبذة عني</a></li>
+        <li><a href="/#tools">الأدوات</a></li>
+        <li><a href="/#services">الخدمات</a></li>
+        <li><a href="/#latest">آخر المستجدات</a></li>
+        <li><a href="/#articles">المقالات</a></li>
+        <li><a href="/#updates">التحديثات</a></li>
+        <li><a href="/#subscribe">النشرة البريدية</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="/#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="post">
+<a class="link" href="/#articles">المقالات</a>
+<h1>بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟</h1>
+<p class="meta">بدر · <time datetime="2026-12-27">27 ديسمبر 2026</time></p>
+<img class="wide" src="cover.png" width="1800" height="1013" alt="بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟">
+<p>قد تشتري أسرع بطاقة ذاكرة في المتجر، ثم تركبها في متحكم الطيران فلا يسجل شيئا. وقد تعمل بطاقة قديمة ورخيصة في المكان نفسه بلا أي مشكلة. السبب أن أجهزة FPV لا تطلب كلها الشيء نفسه، والأغلى ليس دائما الأنسب.</p>
+<p>القاعدة التي تختصر المقال: <b>الأجهزة التي تصور تحتاج السرعة، والأجهزة التي تحفظ الإعدادات والسجلات تحتاج التوافق.</b></p>
+<h2>الجدول المختصر</h2>
+<div class="tbl"><table><thead><tr><th>الجهاز</th><th>السعة المناسبة</th><th>ما الذي تبحث عنه؟</th></tr></thead><tbody><tr><td>DJI O4 Air Unit</td><td>لا يحتاج بطاقة</td><td>ذاكرة داخلية 23GB</td></tr><tr><td>DJI O4 Air Unit Pro</td><td>64GB أو 128GB</td><td><bdi dir="ltr">U3 / V30 / A2</bdi></td></tr><tr><td>DJI Goggles 3 و N3</td><td>64GB أو 128GB</td><td><bdi dir="ltr">U3 / V30 / A2</bdi></td></tr><tr><td>نظارات HDZero</td><td>من 8GB إلى 32GB</td><td>FAT32</td></tr><tr><td>أجهزة التحكم بنظام EdgeTX</td><td>من 8GB إلى 32GB</td><td>FAT32 وليس exFAT</td></tr><tr><td>Blackbox في متحكم الطيران</td><td>32GB أو أقل</td><td>SDHC بنظام FAT32</td></tr></tbody></table></div>
+<h2>كيف تقرأ الرموز المطبوعة على البطاقة؟</h2>
+<p>على البطاقة الصغيرة رموز كثيرة، لكن ثلاثة منها فقط تهمك:</p>
+<ul><li><b>HC أو XC:</b> نوع البطاقة. بطاقات HC تصل إلى 32GB، وما فوقها يكون XC. هذا أهم رمز للأجهزة القديمة ولمتحكم الطيران.</li><li><b>V30 أو U3:</b> أقل سرعة كتابة مضمونة، وهي 30MB في الثانية. هذا أهم رمز للتصوير.</li><li><b>A1 أو A2:</b> سرعة تشغيل التطبيقات، ولا علاقة له بجودة الصورة. ستجده مع ذلك في البطاقات التي توصي بها DJI.</li></ul>
+<p>أما الرقم الكبير على العلبة، مثل 200MB/s، فهو في الغالب سرعة القراءة عند نقل الملفات إلى الحاسوب، وليس سرعة التسجيل.</p>
+<h2>هل تحتاج بطاقة أسرع من V30؟</h2>
+<p>لنحسبها. أعلى معدل تسجيل في O4 Air Unit Pro هو 130Mbps. اقسم الرقم على 8 لتحوله إلى ميغابايت، فتحصل على نحو 16MB في الثانية. بطاقة V30 تضمن 30MB في الثانية، أي قرابة الضعف. لذلك لن تستفيد من دفع المزيد مقابل V60 أو V90.</p>
+<p>وبالحساب نفسه نعرف المدة التقريبية للتسجيل بأعلى جودة:</p>
+<div class="tbl"><table><thead><tr><th>السعة</th><th>مدة التسجيل التقريبية عند 130Mbps</th></tr></thead><tbody><tr><td>4GB (الذاكرة الداخلية في O4 Pro)</td><td>4 دقائق</td></tr><tr><td>64GB</td><td>ساعة و5 دقائق</td></tr><tr><td>128GB</td><td>ساعتان و10 دقائق</td></tr></tbody></table></div>
+<p>هذه أرقام محسوبة، والسعة الفعلية أقل قليلا. لكنها توضح لماذا لا تكفي الذاكرة الداخلية في O4 Pro وحدها.</p>
+<h2>وحدات البث والنظارات من DJI</h2>
+<p>انتبه إلى الفرق بين الوحدتين. <a href="https://www.dji.com/hr/mobile/o4-air-unit/specs" target="_blank" rel="noopener">O4 Air Unit</a> العادية فيها 23GB داخلية ولا تدعم البطاقات أصلا. أما <a href="https://www.dji.com/bg/o4-air-unit/specs" target="_blank" rel="noopener">O4 Air Unit Pro</a> ففيها 4GB فقط، وتدعم microSD حتى 512GB، ومن البطاقات التي توصي بها DJI لها Lexar Professional 1066x بسعة 64GB أو 128GB.</p>
+<p>وفي <a href="https://www.dji.com/goggles-3/specs?set_region=US" target="_blank" rel="noopener">DJI Goggles 3</a> الحد الأقصى أيضا 512GB، ومن البطاقات الموصى بها Kingston Canvas Go! Plus. النظارة تسجل بثا أخف من تسجيل وحدة البث، لذلك تكفيها 64GB في أغلب الحالات.</p>
+<h2>نظارات HDZero</h2>
+<p>الأمر هنا معكوس: البطاقة الصغيرة هي المطلوبة. <a href="https://manuals.online/divimath/receiver/hdzero/user-manual/114p4" target="_blank" rel="noopener">دليل HDZero</a> يوصي ببطاقة من 8GB إلى 32GB، مهيأة بنظام FAT32 مع اختيار حجم الوحدة (Allocation unit size) بقيمة 4096.</p>
+<h2>جهاز التحكم</h2>
+<p>نظام EdgeTX يحفظ على البطاقة إعدادات النماذج والأصوات والصور، وهي ملفات صغيرة. تقول <a href="https://radiomasterrc.freshdesk.com/support/solutions/articles/64000248823-how-do-i-back-and-restore-my-sd-card-and-firmware-" target="_blank" rel="noopener">RadioMaster</a> إن 8GB تكفي عادة، وتنصح بألا تتجاوز 32GB وأن تكون التهيئة FAT32 وليس exFAT.</p>
+<div class="note"><b>قبل تبديل البطاقة:</b> انسخ كل ما فيها إلى حاسوبك. إعدادات نماذجك محفوظة هناك، وضياعها يعني إعداد كل درون من جديد.</div>
+<h2>لماذا لا يرى Blackbox بطاقتي؟</h2>
+<p>هذه أشهر مشكلة في الموضوع كله. <a href="https://betaflight.com/docs/development/Blackbox" target="_blank" rel="noopener">وثائق Betaflight</a> واضحة: المدعوم هو SDSC و SDHC من 1GB إلى 32GB، بنظام FAT16 أو FAT32، أما بطاقات SDXC فغير مدعومة.</p>
+<p>وهنا يقع كثيرون في الخطأ: يهيئون بطاقة 64GB بنظام FAT32 ويتوقعون أن تعمل. التهيئة تغير نظام الملفات، لكنها لا تغير نوع البطاقة، فتبقى SDXC.</p>
+<p>وإذا وجدت على البطاقة ملفا اسمه <b>FREESPAC.E</b> فلا تقلق. ينشئه Betaflight ليحجز مساحة للسجلات، وأقصى حجم له 4GB. وعندما تمتلئ هذه المساحة يتوقف التسجيل، فانقل سجلاتك إلى الحاسوب ثم هيئ البطاقة من جديد.</p>
+<p>أما إذا كانت ذاكرة Blackbox مدمجة في متحكم الطيران لديك، فلا تحتاج بطاقة.</p>
+<img class="tall" src="blackbox.png" width="1800" height="1634" alt="بطاقات SDHC حتى 32GB مدعومة في Blackbox، وبطاقات SDXC الأكبر غير مدعومة حتى لو هيئت بنظام FAT32" loading="lazy">
+<h2>خمس خطوات قبل أن تثق ببطاقة جديدة</h2>
+<ol><li>اشتر من بائع موثوق، فالبطاقات المقلدة منتشرة وقد تعمل جيدا في البداية.</li><li>افحص السعة الحقيقية ببرنامج H2testw على Windows أو F3 على Mac و Linux. الفحص يملأ البطاقة، فافعله وهي فارغة.</li><li>هيئ البطاقة داخل الجهاز نفسه إذا كان يوفر هذا الخيار.</li><li>سجل مقطعا قصيرا بأعلى جودة، ثم شغله على الحاسوب.</li><li>أوقف التسجيل قبل فصل البطارية، حتى لا يتلف المقطع الأخير.</li></ol>
+<h2>الخلاصة</h2>
+<p>إذا أردت شراء بطاقتين فقط تغطيان أغلب احتياجك، فخذ واحدة 128GB بتصنيف V30 للتصوير، وأخرى 32GB من نوع SDHC لمتحكم الطيران أو جهاز التحكم. وقبل الشراء راجع دليل جهازك، لأن الحدود تختلف من طراز إلى آخر.</p>
+<p>هل واجهت مشكلة مع بطاقة ذاكرة؟ شاركنا نوع الجهاز وسعة البطاقة في مجتمع <a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">FPV Arabia على Discord</a>.</p>
+<h2>المصادر</h2>
+<ul class="src" dir="ltr"><li><a href="https://oscarliang.com/sd-cards-fpv/" target="_blank" rel="noopener">Oscar Liang: Best SD Cards for FPV</a></li><li><a href="https://betaflight.com/docs/development/Blackbox" target="_blank" rel="noopener">Betaflight: Blackbox</a></li><li><a href="https://www.dji.com/bg/o4-air-unit/specs" target="_blank" rel="noopener">DJI: O4 Air Unit Pro Specs</a></li><li><a href="https://www.dji.com/hr/mobile/o4-air-unit/specs" target="_blank" rel="noopener">DJI: O4 Air Unit Specs</a></li><li><a href="https://www.dji.com/goggles-3/specs?set_region=US" target="_blank" rel="noopener">DJI: Goggles 3 Specs</a></li><li><a href="https://manuals.online/divimath/receiver/hdzero/user-manual/114p4" target="_blank" rel="noopener">HDZero User Manual</a></li><li><a href="https://radiomasterrc.freshdesk.com/support/solutions/articles/64000248823-how-do-i-back-and-restore-my-sd-card-and-firmware-" target="_blank" rel="noopener">RadioMaster: SD card backup</a></li></ul>
+<div class="note"><b>للأمانة العلمية:</b> انطلقت فكرة هذا المقال من دليل <a href="https://oscarliang.com/sd-cards-fpv/" target="_blank" rel="noopener">Oscar Liang</a> لبطاقات الذاكرة، ومنه أخذت معدل تسجيل O4 Air Unit Pro ومعظم نصائح فحص البطاقة. المقال ليس ترجمة له، بل كتبته بترتيب مختلف، وراجعت حدود الأجهزة في وثائق الشركات و Betaflight.</div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · بدر</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@bader.fpv" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

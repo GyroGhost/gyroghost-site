@@ -210,10 +210,13 @@ function startTicker(items) {
 
 /* ---------- articles: newest 3 posts from the Blogger feed ---------- */
 const BLOG_FEED = 'https://baderfpv.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=3&callback=ggArticles';
-// Blog posts that also have a full page on this site: Blogger path -> page here.
-const SITE_ARTICLES = {
-  '/2026/12/analog-dji-goggles.html': '/articles/analog-dji-goggles/'
-};
+// Articles with a full page on this site, newest first. Add new ones at the top.
+// "blogger" is the path of the same post on Blogger, if it was published there too.
+const SITE_ARTICLES = [
+  { date: '2026-12-27', href: '/articles/sd-cards-fpv/', title: 'بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟' },
+  { date: '2026-12-27', href: '/articles/analog-dji-goggles/', title: 'تشغيل Analog على نظارات DJI: ما المتاح وما المخاطر؟',
+    blogger: '/2026/12/analog-dji-goggles.html' }
+];
 // Some posts have no title in Blogger, so fall back to the first heading or the first line of the post.
 function postTitle(e) {
   const t = ((e.title && e.title.$t) || '').trim();
@@ -230,19 +233,24 @@ window.ggArticles = (data) => {
   const entries = (data && data.feed && data.feed.entry) || [];
   if (!list || !entries.length) return;
   const more = LANG === 'en' ? 'Read the article' : 'اقرأ المقال';
-  list.textContent = '';
+  const items = SITE_ARTICLES.slice();
   entries.forEach((e) => {
     const link = (e.link || []).find((l) => l.rel === 'alternate');
     if (!link) return;
-    const local = SITE_ARTICLES[new URL(link.href).pathname];
-    const attrs = local ? { class: 'art', href: local }
-                        : { class: 'art', href: link.href, target: '_blank', rel: 'noopener' };
-    const a = el('a', attrs, [
-      el('span', { class: 'art-date', text: String((e.published && e.published.$t) || '').slice(0, 10) }),
-      el('b', { dir: 'rtl', text: postTitle(e) }),
+    const title = postTitle(e), path = new URL(link.href).pathname;
+    if (SITE_ARTICLES.some((s) => s.blogger === path || s.title === title)) return;
+    items.push({ date: String((e.published && e.published.$t) || '').slice(0, 10), href: link.href, title, ext: true });
+  });
+  items.sort((x, y) => y.date.localeCompare(x.date));
+  list.textContent = '';
+  items.slice(0, 3).forEach((it) => {
+    const attrs = { class: 'art', href: it.href };
+    if (it.ext) { attrs.target = '_blank'; attrs.rel = 'noopener'; }
+    list.appendChild(el('a', attrs, [
+      el('span', { class: 'art-date', text: it.date }),
+      el('b', { dir: 'rtl', text: it.title }),
       el('span', { class: 'art-more', text: more })
-    ]);
-    list.appendChild(a);
+    ]));
   });
 };
 if (document.getElementById('artsList')) {
