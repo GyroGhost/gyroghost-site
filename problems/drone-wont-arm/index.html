@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرون لا يستجيب لمفتاح التشغيل (ARM) · GyroGhost</title>
+<meta name="description" content="لماذا لا يعمل الدرون عند تحريك مفتاح ARM؟ اعرف السبب من أمر status في Betaflight، مع جدول لأشهر الأسباب وحلولها.">
+<link rel="canonical" href="https://gyroghost.com/problems/drone-wont-arm/">
+<meta property="og:title" content="الدرون لا يستجيب لمفتاح التشغيل (ARM)">
+<meta property="og:description" content="لماذا لا يعمل الدرون عند تحريك مفتاح ARM؟ اعرف السبب من أمر status في Betaflight، مع جدول لأشهر الأسباب وحلولها.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gyroghost.com/problems/drone-wont-arm/">
+<meta property="og:image" content="https://gyroghost.com/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="/feed.xml">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="stylesheet" href="/assets/article.css?v=1">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="/" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+    </div>
+    <nav aria-label="القائمة">
+      <ul>
+        <li><a href="/#about">نبذة عني</a></li>
+        <li><a href="/#tools">الأدوات</a></li>
+        <li><a href="/problems/">مشاكل وحلول</a></li>
+        <li><a href="/#services">الخدمات</a></li>
+        <li><a href="/#latest">آخر المستجدات</a></li>
+        <li><a href="/#articles">المقالات</a></li>
+        <li><a href="/#subscribe">النشرة البريدية</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="/#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="post">
+<a class="link" href="/problems/">كل المشاكل</a>
+<h1>الدرون لا يستجيب لمفتاح التشغيل (ARM)</h1>
+<p class="meta">التشغيل</p>
+<div class="note"><b>الجواب المختصر:</b> لا تخمن. يخبرك Betaflight بالسبب بنفسه: افتح صفحة CLI واكتب <bdi dir="ltr"><code>status</code></bdi>، ثم اقرأ سطر Arming disable flags.</div>
+<div class="note"><b>قبل أي خطوة:</b> انزع المراوح. لا تجرب المحركات على الطاولة والمراوح مركبة.</div><h2>أشهر الأسباب وحلولها</h2>
+<div class="tbl"><table><thead><tr><th>الرمز</th><th>المعنى</th><th>الحل</th></tr></thead><tbody>
+<tr><td>RXLOSS</td><td>لا توجد إشارة من المستقبل</td><td>افحص المستقبل واتصاله بجهاز التحكم</td></tr>
+<tr><td>THROTTLE</td><td>الثروتل ليس في الأسفل</td><td>أنزل الثروتل إلى أقل قيمة</td></tr>
+<tr><td>ANGLE</td><td>الدرون مائل</td><td>ضعه على سطح مستو. الحد الافتراضي 25 درجة</td></tr>
+<tr><td>ARMSWITCH</td><td>مفتاح التشغيل كان مفعلا من البداية</td><td>أعد المفتاح إلى وضع الإيقاف ثم شغله</td></tr>
+<tr><td>CLI</td><td>صفحة CLI مفتوحة</td><td>اخرج منها. ظهور هذا الرمز طبيعي وأنت تكتب الأمر</td></tr>
+<tr><td>MSP</td><td>الدرون متصل ببرنامج Betaflight</td><td>اضغط زر قطع الاتصال في البرنامج. فصل السلك وحده لا يكفي</td></tr>
+<tr><td>GPS</td><td>وضع GPS Rescue مفعل والأقمار غير كافية</td><td>انتظر التقاط الأقمار، أو راجع إعداد GPS Rescue</td></tr>
+<tr><td>DSHOT_TELEM</td><td>لا تصل قراءة سرعة المحركات</td><td>تأكد أن ESC يدعم Bidirectional DShot</td></tr>
+<tr><td>NO_ACC_CAL</td><td>مستشعر التسارع يحتاج معايرة</td><td>عايره من صفحة Setup</td></tr></tbody></table></div>
+<p>القائمة الكاملة في <a href="https://betaflight.com/docs/wiki/guides/current/Arming-Sequence-And-Safety" target="_blank" rel="noopener">وثائق Betaflight</a>.</p>
+<h2>في الميدان بلا حاسوب</h2>
+<p>إذا كان في الدرون منبه صوتي، فسيصدر خمس نغمات قصيرة بعد محاولة التشغيل، ثم رقم السبب: النغمة الطويلة تساوي 5 والقصيرة تساوي 1. مثال: طويلة وثلاث قصيرة تعني 8، أي أن الثروتل مرتفع.</p>
+<h2>لم تحل المشكلة؟</h2>
+<p>جرب أداة <a href="https://gyroghost.github.io/step-response/#setup-check" target="_blank" rel="noopener">Setup Check</a> المجانية، أو <a href="/#order">أرسل لي المشكلة</a> وسأساعدك في حلها.</p>
+<h2>المصادر</h2>
+<ul class="src" dir="ltr"><li><a href="https://betaflight.com/docs/wiki/guides/current/Arming-Sequence-And-Safety" target="_blank" rel="noopener">Betaflight: Arming Sequence and Safety</a></li></ul>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · بدر</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@bader.fpv" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

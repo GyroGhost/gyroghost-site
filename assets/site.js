@@ -160,15 +160,6 @@ fetch(ROOT + 'content.json', { cache: 'no-cache' })
       card.querySelector('.cap').href = url || CONFIG.profiles[key];
     });
     startTicker(Array.isArray(data.updates) ? data.updates : []);
-    const list = document.getElementById('updatesList');
-    if (list && Array.isArray(data.updates) && data.updates.length) {
-      list.textContent = '';
-      data.updates.forEach((u) => {
-        const type = u.type === 'issue' ? 'issue' : 'new';
-        list.appendChild(el('li', {}, [el('span', { class: 'tag ' + type, text: T.tags[type] }),
-          el('span', { text: u[LANG] || u.ar || u.en || '' })]));
-      });
-    }
   })
   .catch(() => {
     document.querySelectorAll('[data-video]').forEach((card) => {
@@ -187,7 +178,7 @@ function startTicker(items) {
   const show = () => {
     const u = items[i];
     link.textContent = u[LANG] || u.ar || u.en;
-    link.href = u.link || '#updates';
+    link.href = u.link || '#latest';
     if (u.link && !u.link.startsWith('#')) { link.target = '_blank'; link.rel = 'noopener'; }
     else { link.removeAttribute('target'); link.removeAttribute('rel'); }
   };

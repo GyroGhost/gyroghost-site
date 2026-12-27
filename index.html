@@ -27,10 +27,10 @@
       <ul>
         <li><a href="#about">نبذة عني</a></li>
         <li><a href="#tools">الأدوات</a></li>
+        <li><a href="#problems">مشاكل وحلول</a></li>
         <li><a href="#services">الخدمات</a></li>
         <li><a href="#latest">آخر المستجدات</a></li>
         <li><a href="#articles">المقالات</a></li>
-        <li><a href="#updates">التحديثات</a></li>
         <li><a href="#subscribe">النشرة البريدية</a></li>
       </ul>
     </nav>
@@ -39,7 +39,7 @@
   <div class="ticker" id="ticker" hidden>
     <div class="wrap ticker-in">
       <span class="ticker-tag">جديد الموقع</span>
-      <a class="ticker-text" id="tickerText" href="#updates"></a>
+      <a class="ticker-text" id="tickerText" href="#latest"></a>
     </div>
   </div>
 </header>
@@ -86,6 +86,19 @@
         <a class="tool" href="https://gyroghost.github.io/step-response/#setup-check"><b>Setup Check</b><span>اكتشف أخطاء الإعداد قبل الطيران.</span></a>
         <a class="tool" href="https://gyroghost.github.io/step-response/#gglink"><b>GG Link</b><span>مراقبة إشارة ExpressLRS على الريموت.</span></a>
         <a class="tool" href="https://gyroghost.github.io/step-response/#esc-guide"><b>ESC Guide</b><span>إعدادات بداية للـ ESC حسب محركاتك.</span></a>
+    </div>
+  </section>
+
+  <section class="wrap" id="problems">
+    <div class="head">
+      <div><h2>مشاكل وحلول</h2><p class="sub sub-tight">حلول مختصرة لأشهر المشاكل، خطوة بخطوة.</p></div>
+      <a class="link" href="/problems/">كل المشاكل</a>
+    </div>
+    <div class="arts">
+        <a class="art" href="/problems/receiver-not-binding/"><span class="art-date" dir="rtl">الاتصال</span><b dir="rtl">المستقبل لا يرتبط بجهاز التحكم (ExpressLRS)</b><span class="art-more">اعرف الحل</span></a>
+        <a class="art" href="/problems/no-stick-movement/"><span class="art-date" dir="rtl">الاتصال</span><b dir="rtl">المستقبل متصل لكن القنوات لا تتحرك في Betaflight</b><span class="art-more">اعرف الحل</span></a>
+        <a class="art" href="/problems/drone-wont-arm/"><span class="art-date" dir="rtl">التشغيل</span><b dir="rtl">الدرون لا يستجيب لمفتاح التشغيل (ARM)</b><span class="art-more">اعرف الحل</span></a>
+        <a class="art" href="/problems/flips-on-takeoff/"><span class="art-date" dir="rtl">الإقلاع</span><b dir="rtl">الدرون ينقلب عند الإقلاع</b><span class="art-more">اعرف الحل</span></a>
     </div>
   </section>
 
@@ -157,12 +170,6 @@
     </div>
   </section>
 
-  <section class="wrap" id="updates">
-    <div class="box">
-      <h2>التحديثات والمشاكل المعروفة</h2>
-      <ul class="updates" id="updatesList"></ul>
-    </div>
-  </section>
   <section class="wrap" id="subscribe" hidden>
     <div class="sub-box">
       <div class="sub-text">
@@ -217,7 +224,7 @@
   <button class="btn primary fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel">اسأل المساعد</button>
 </div>
 
-<script src="assets/site.js?v=15" defer></script>
+<script src="assets/site.js?v=16" defer></script>
 <script src="assets/articles.js?v=2" defer></script>
 </body>
 </html>

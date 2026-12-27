@@ -123,7 +123,7 @@ def content_items(data):
             continue
         digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
         items.append({"guid": "update:" + digest, "title": text,
-                      "link": u.get("link") or SITE + "#updates",
+                      "link": u.get("link") or SITE,
                       "description": u.get("en", ""), "date": parse_date(u.get("date", ""))})
     return items
 
