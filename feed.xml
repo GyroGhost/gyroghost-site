@@ -6,7 +6,25 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 22:11:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:39:52 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: شلون تنزل من البرج؟ 🏢⬇️</title>
+      <link>https://www.youtube.com/watch?v=mTL5bk1jL0E</link>
+      <guid isPermaLink="false">yt:mTL5bk1jL0E</guid>
+      <pubDate>Mon, 28 Dec 2026 07:10:47 +0000</pubDate>
+      <description>1️⃣ تعال على وجه العمارة
+2️⃣ Pitch لورا مع Throttle، واصعد
+3️⃣ اقطع قبل الطرف، والدفعة توصلك
+4️⃣ عند الطرف اكسر: Yaw كامل
+5️⃣ انزل والـ Throttle مقطوع، لأنه يبعدك عن الجدار
+6️⃣ من آخر ثلث: Pitch لورا و Throttle كامل
+
+⚠️ مبنى فاضي وبإذن، وأول مرة ابدأ تطلع من أعلى
+
+كم متر أعلى برج نزلته؟ 👇
+
+#FPV #درون #فري_ستايل #FPVFreestyle #GyroGhost</description>
+    </item>
     <item>
       <title>مقال جديد: تشغيل Analog على نظارات DJI، ما المتاح وما المخاطر؟</title>
       <link>https://gyroghost.com/articles/analog-dji-goggles/</link>
@@ -196,23 +214,6 @@ GyroGhost
 وإذا عندك سؤال اكتبه بالتعليقات ✍️
 
 #FPV #ELRS #ExpressLRS #Betaflight #درون #طيران_FPV #الكويت</description>
-    </item>
-    <item>
-      <title>فيديو جديد: KnifeEdge</title>
-      <link>https://www.youtube.com/watch?v=PrNOO38-NrU</link>
-      <guid isPermaLink="false">yt:PrNOO38-NrU</guid>
-      <pubDate>Mon, 21 Dec 2026 07:00:29 +0000</pubDate>
-      <description>الـ Knife Edge 🔪🌳
-فتحة بين غصنين أضيق من الدرون؟ اقلبه على جنبه وعدّي 😮‍💨
-
-‏Roll 90 ← نزّل الثروتل ← عدّي ← رجّع وزيد
-
-تقدر تعدّيها؟ اكتب بالتعليقات 👇
-وارسلها لربعك اللي دايماً يضرب بالأغصان 😂
-
-🎮 3D animation · شرح تعليمي
-
-#fyp #FPV #درون #فري_ستايل #FPVFreestyle #KnifeEdge #GyroGhost #الكويت</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
