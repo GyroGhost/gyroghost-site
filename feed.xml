@@ -6,7 +6,33 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 04:50:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:33:31 +0000</lastBuildDate>
+    <item>
+      <title>ريل جديد على Instagram</title>
+      <link>https://www.instagram.com/p/DhcjjxURtva/</link>
+      <guid isPermaLink="false">instagram:https://www.instagram.com/p/DhcjjxURtva/</guid>
+      <pubDate>Tue, 29 Dec 2026 07:33:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>فيديو جديد: الـ Split-S من السقف، وتطلع من الشباك 🏚️🔥</title>
+      <link>https://www.youtube.com/watch?v=dx2Ubtfwb2k</link>
+      <guid isPermaLink="false">yt:dx2Ubtfwb2k</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:04 +0000</pubDate>
+      <description>1️⃣ اصعد لين حافة السقف
+2️⃣ عند الحافة: اقطع و Roll
+3️⃣ لمسة Throttle: وقفة فوق الفتحة
+4️⃣ صفر Throttle، ودش
+5️⃣ داخل: Throttle و Pitch لورا
+6️⃣ واطلع من الشباك
+
+⚠️ جربها بالمحاكي أول، وبعدها على مبنى فاضي وبإذن
+
+الفكرة من @karteeer_fpv 🙌
+
+تقدر عليها؟ 👇
+
+#FPV #درون #فري_ستايل #SplitS #GyroGhost</description>
+    </item>
     <item>
       <title>مقال جديد: أفضل درون Tiny Whoop، كيف تختار الأنسب لك؟</title>
       <link>https://gyroghost.com/articles/best-tiny-whoop/</link>
@@ -58,12 +84,6 @@
 صارت لك؟ 👇
 
 #درون #الكويت #تعليم #fpv #vtx</description>
-    </item>
-    <item>
-      <title>ريل جديد على Instagram</title>
-      <link>https://www.instagram.com/p/DhZ-zPMRAwk/</link>
-      <guid isPermaLink="false">instagram:https://www.instagram.com/p/DhZ-zPMRAwk/</guid>
-      <pubDate>Sat, 26 Dec 2026 11:16:12 +0000</pubDate>
     </item>
     <item>
       <title>فيديو جديد: عبارة وحدة تشبك ريموتك بكل دروناتك 🔗</title>
@@ -207,20 +227,6 @@ GyroGhost
 شنو الحركة اللي تبيها بالحلقة الجاية؟ 👇
 
 #FPV #FPVFreestyle #PowerLoop #درون #الكويت</description>
-    </item>
-    <item>
-      <title>فيديو جديد: ٣ إعدادات ما تقدر تغيّرها إلا عن طريق الواي فاي 📶</title>
-      <link>https://www.youtube.com/watch?v=O5u3N4GsBG4</link>
-      <guid isPermaLink="false">yt:O5u3N4GsBG4</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:37 +0000</pubDate>
-      <description>كثير يدورون عليها في البيتافلايت أو بالريموت وما يلقونها، لأنها تنضبط من الواي فاي بس.
-
-شاهد الريلز للآخر وبتعرف وين مكانها وكيف تدخل لها خطوة بخطوة 👇
-
-احفظ الفيديو عشان ترجع له وقت الحاجة 🔖
-وإذا عندك سؤال اكتبه بالتعليقات ✍️
-
-#FPV #ELRS #ExpressLRS #Betaflight #درون #طيران_FPV #الكويت</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
