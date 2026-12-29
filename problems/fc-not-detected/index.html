@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الكمبيوتر لا يتعرف على متحكم الطيران · GyroGhost</title>
+<meta name="description" content="متحكم الطيران لا يظهر في Betaflight؟ خطوات الفحص بالترتيب: كيبل البيانات، ومنفذ USB، وإدارة الأجهزة، والتعريف، ووضع DFU.">
+<link rel="canonical" href="https://gyroghost.com/problems/fc-not-detected/">
+<meta property="og:title" content="الكمبيوتر لا يتعرف على متحكم الطيران">
+<meta property="og:description" content="متحكم الطيران لا يظهر في Betaflight؟ خطوات الفحص بالترتيب: كيبل البيانات، ومنفذ USB، وإدارة الأجهزة، والتعريف، ووضع DFU.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gyroghost.com/problems/fc-not-detected/">
+<meta property="og:image" content="https://gyroghost.com/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="GyroGhost" href="/feed.xml">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=13">
+<link rel="stylesheet" href="/assets/article.css?v=1">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">
+      <a class="logo" href="/" aria-label="GyroGhost"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#E03A3E" stroke-width="3.5" stroke-dasharray="80 21" stroke-linecap="round"/><path d="M14 27v-9a6 6 0 0 1 12 0v9l-2-1.6-2 1.6-2-1.6-2 1.6-2-1.6z" fill="#1F2430"/><circle cx="17.6" cy="18" r="1.3" fill="#fff"/><circle cx="22.4" cy="18" r="1.3" fill="#fff"/></svg><span class="logo-text"><b>Gyro<span>Ghost</span></b><small>Bader.fpv</small></span></a>
+    </div>
+    <nav aria-label="القائمة">
+      <ul>
+        <li><a href="/#about">نبذة عني</a></li>
+        <li><a href="/#tools">الأدوات</a></li>
+        <li><a href="/problems/">مشاكل وحلول</a></li>
+        <li><a href="/#services">الخدمات</a></li>
+        <li><a href="/#latest">آخر المستجدات</a></li>
+        <li><a href="/#articles">المقالات</a></li>
+        <li><a href="/#subscribe">النشرة البريدية</a></li>
+      </ul>
+    </nav>
+    <a class="btn primary" href="/#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="post">
+<a class="link" href="/problems/">كل المشاكل</a>
+<h1>الكمبيوتر لا يتعرف على متحكم الطيران</h1>
+<p class="meta">الاتصال بالكمبيوتر</p>
+<div class="note"><b>الجواب المختصر:</b> ابدأ بالكيبل. إضاءة اللوحة لا تثبت أنه سليم، فكيبل الشحن يضيئها أيضا دون أن ينقل البيانات.</div>
+<h2>خطوات الحل بالترتيب</h2><ol>
+<li><b>غير الكيبل.</b> استخدم كيبلا <a href="https://betaflight.com/docs/wiki/guides/current/USB-Flashing" target="_blank" rel="noopener">ينقل البيانات</a>، وجربه مع جهاز آخر لتتأكد منه.</li>
+<li><b>غير المنفذ.</b> وصل اللوحة بالكمبيوتر مباشرة دون موزع USB، ثم جرب منفذا آخر.</li>
+<li><b>أعد التشغيل.</b> أغلق أي برنامج آخر قد يستخدم المنفذ، ثم أعد تشغيل Betaflight والكمبيوتر.</li>
+<li><b>افتح إدارة الأجهزة في Windows.</b> راقب ما يظهر عند توصيل اللوحة، ثم قارنه بالجدول في الأسفل.</li>
+<li><b>ثبت التعريف.</b> إذا كان التعريف ناقصا، فشغل أداة <a href="https://github.com/ImpulseRC/ImpulseRC_Driver_Fixer" target="_blank" rel="noopener">ImpulseRC Driver Fixer</a> واللوحة موصولة. لوحات AT32 <a href="https://oscarliang.com/fc-driver-issues-flash-firmware" target="_blank" rel="noopener">لا تدعمها هذه الأداة</a>، ولها تعريف خاص من شركة Artery.</li>
+<li><b>جرب وضع DFU.</b> اضغط زر BOOT أثناء توصيل الكيبل <a href="https://speedybee.zendesk.com/hc/en-us/articles/19912318705307-What-If-your-Flight-Controller-Won-t-Enter-the-DFU-Mode-Windows" target="_blank" rel="noopener">نحو ثانيتين ثم اتركه</a>. إذا لم تظهر، فشغل أداة التعريف مرة أخرى واللوحة في هذا الوضع. وإذا ظهرت، فقد تحتاج إلى إعادة تثبيت النظام. احفظ إعداداتك أولا إن أمكن.</li></ol>
+<h2>ماذا تقول لك إدارة الأجهزة؟</h2>
+<div class="tbl"><table><thead><tr><th>ما يظهر</th><th>المعنى</th></tr></thead><tbody><tr><td>منفذ COM</td><td>الوضع العادي. اختر هذا المنفذ في Betaflight</td></tr><tr><td>STM32 BOOTLOADER</td><td>اللوحة في وضع DFU الخاص بالتحديث</td></tr><tr><td>Unknown USB Device</td><td>ابدأ بتغيير الكيبل والمنفذ، ثم ثبت التعريف</td></tr><tr><td>لا شيء</td><td>الكيبل للشحن فقط، أو منفذ USB في اللوحة تالف</td></tr></tbody></table></div>
+<h2>لم تحل المشكلة؟</h2>
+<p>جرب أداة <a href="https://gyroghost.github.io/step-response/#setup-check" target="_blank" rel="noopener">Setup Check</a> المجانية، أو <a href="/#order">أرسل لي المشكلة</a> وسأساعدك في حلها.</p>
+<h2>المصادر</h2>
+<ul class="src" dir="ltr"><li><a href="https://betaflight.com/docs/wiki/guides/current/USB-Flashing" target="_blank" rel="noopener">Betaflight: USB Flashing</a></li><li><a href="https://oscarliang.com/fc-driver-issues-flash-firmware" target="_blank" rel="noopener">Oscar Liang: Flight controller driver issues</a></li><li><a href="https://speedybee.zendesk.com/hc/en-us/articles/19912318705307-What-If-your-Flight-Controller-Won-t-Enter-the-DFU-Mode-Windows" target="_blank" rel="noopener">SpeedyBee: FC will not enter DFU mode</a></li></ul>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>GyroGhost · بدر</span>
+    <ul>
+        <li><a href="https://www.youtube.com/@bader-fpv" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.instagram.com/bader.fpv/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@bader.fpv" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://discord.gg/6UfnkrcX9v" target="_blank" rel="noopener">Discord</a></li>
+        <li><a href="https://github.com/GyroGhost" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

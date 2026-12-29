@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المستقبل متصل لكن القنوات لا تتحرك في Betaflight · GyroGhost</title>
-<meta name="description" content="مصباح المستقبل ثابت لكن القنوات لا تتحرك في صفحة Receiver؟ افحص أسلاك TX و RX، ثم Serial RX، ثم بروتوكول CRSF، ثم Baud Rate.">
+<meta name="description" content="مصباح المستقبل ثابت لكن القنوات لا تتحرك في صفحة Receiver؟ افحص أسلاك TX و RX، ثم منفذ UART، ثم بروتوكول CRSF، ثم Baud Rate.">
 <link rel="canonical" href="https://gyroghost.com/problems/no-stick-movement/">
 <meta property="og:title" content="المستقبل متصل لكن القنوات لا تتحرك في Betaflight">
-<meta property="og:description" content="مصباح المستقبل ثابت لكن القنوات لا تتحرك في صفحة Receiver؟ افحص أسلاك TX و RX، ثم Serial RX، ثم بروتوكول CRSF، ثم Baud Rate.">
+<meta property="og:description" content="مصباح المستقبل ثابت لكن القنوات لا تتحرك في صفحة Receiver؟ افحص أسلاك TX و RX، ثم منفذ UART، ثم بروتوكول CRSF، ثم Baud Rate.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://gyroghost.com/problems/no-stick-movement/">
 <meta property="og:image" content="https://gyroghost.com/assets/hero.jpg">
@@ -49,7 +49,7 @@
 <div class="note"><b>الجواب المختصر:</b> إذا كان مصباح المستقبل ثابتا فالربط سليم، والمشكلة بين المستقبل ومتحكم الطيران: في الأسلاك أو في الإعدادات.</div>
 <h2>خطوات الحل بالترتيب</h2><ol>
 <li><b>افحص الأسلاك.</b> طرف TX في المستقبل يذهب إلى RX في متحكم الطيران، وطرف RX إلى TX، <a href="https://www.expresslrs.org/quick-start/receivers/wiring-up" target="_blank" rel="noopener">وكلاهما على رقم UART نفسه</a>.</li>
-<li><b>افتح صفحة Ports.</b> فعل Serial RX على رقم UART الذي وصلت به المستقبل، وليس على غيره.</li>
+<li><b>اختر المنفذ حسب نسختك.</b> في 2026.12 أو أحدث، اختر رقم UART الذي وصلت به المستقبل <a href="https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes" target="_blank" rel="noopener">من صفحة Receiver</a>. في النسخ الأقدم، افتح صفحة Ports وفعل Serial RX على الرقم نفسه.</li>
 <li><b>افتح صفحة Receiver.</b> اختر Serial للنوع و <a href="https://www.expresslrs.org/quick-start/receivers/configuring-fc" target="_blank" rel="noopener">CRSF للبروتوكول</a>.</li>
 <li><b>راجع Baud Rate.</b> القيمة الافتراضية في ExpressLRS هي 420000. إذا غيرتها في المستقبل، <a href="https://georgebridgeman.com/posts/elrs-no-stick-betaflight/" target="_blank" rel="noopener">فقد تتوقف القنوات كلها</a>.</li></ol>
 <p>لم تفهم معنى Baud Rate؟ شرحناه في مقال <a href="/articles/fpv-speeds/">كل السرعات في FPV</a>.</p>
@@ -58,7 +58,7 @@
 <h2>لم تحل المشكلة؟</h2>
 <p>جرب أداة <a href="https://gyroghost.github.io/step-response/#setup-check" target="_blank" rel="noopener">Setup Check</a> المجانية، أو <a href="/#order">أرسل لي المشكلة</a> وسأساعدك في حلها.</p>
 <h2>المصادر</h2>
-<ul class="src" dir="ltr"><li><a href="https://www.expresslrs.org/quick-start/troubleshooting/" target="_blank" rel="noopener">ExpressLRS: Troubleshooting</a></li><li><a href="https://www.expresslrs.org/quick-start/receivers/wiring-up" target="_blank" rel="noopener">ExpressLRS: Receiver Wiring</a></li><li><a href="https://www.expresslrs.org/quick-start/receivers/configuring-fc" target="_blank" rel="noopener">ExpressLRS: Configuring FC</a></li><li><a href="https://georgebridgeman.com/posts/elrs-no-stick-betaflight/" target="_blank" rel="noopener">George Bridgeman: No stick movement in Betaflight</a></li></ul>
+<ul class="src" dir="ltr"><li><a href="https://www.expresslrs.org/quick-start/troubleshooting/" target="_blank" rel="noopener">ExpressLRS: Troubleshooting</a></li><li><a href="https://www.expresslrs.org/quick-start/receivers/wiring-up" target="_blank" rel="noopener">ExpressLRS: Receiver Wiring</a></li><li><a href="https://www.expresslrs.org/quick-start/receivers/configuring-fc" target="_blank" rel="noopener">ExpressLRS: Configuring FC</a></li><li><a href="https://georgebridgeman.com/posts/elrs-no-stick-betaflight/" target="_blank" rel="noopener">George Bridgeman: No stick movement in Betaflight</a></li><li><a href="https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes" target="_blank" rel="noopener">Betaflight: 2026.12 Release Notes</a></li></ul>
 </article>
 </main>
 
