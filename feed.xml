@@ -6,7 +6,22 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 07:26:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:12:26 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: قيتين جنب بعض.. من وين تبدا اللوب؟ 🏁</title>
+      <link>https://www.youtube.com/watch?v=e-sOjkPhvAg</link>
+      <guid isPermaLink="false">yt:e-sOjkPhvAg</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:18 +0000</pubDate>
+      <description>1. تعال من الجنب، مو سيدا
+2. ادش من الزاوية السفلية اليسار
+3. اطلع من الزاوية العلوية اليمين
+4. اللوب جنب راس عمود الثاني
+5. كمّل السحب وادش القيت الثاني
+
+انت تدشها من الزاوية ولا سيدا؟ 👇
+
+#درون #سباق_الدرون #الكويت #fpv #fpvracing</description>
+    </item>
     <item>
       <title>مقال جديد: نظارة FPV بـ 3 دولارات فقط !!</title>
       <link>https://gyroghost.com/articles/phone-fpv-goggles/</link>
@@ -213,27 +228,6 @@ GyroGhost
 🎮 3D · سباق الأشباح #1
 
 #FPV #FPVRacing #DroneRacing #درون #الكويت</description>
-    </item>
-    <item>
-      <title>فيديو جديد: Sideways Power Loop</title>
-      <link>https://www.youtube.com/watch?v=sMN5C3Ng_zg</link>
-      <guid isPermaLink="false">yt:sMN5C3Ng_zg</guid>
-      <pubDate>Tue, 22 Dec 2026 09:20:37 +0000</pubDate>
-      <description>تعرف الـ Power Loop؟ سوّه ووجه الدرون على الجنب 👀
-
-1️⃣ طير باتجاه الجسر من تحت
-2️⃣ لف Yaw 90 يسار
-3️⃣ Roll يسار مع Power، لفة كاملة حول الجسر
-4️⃣ Yaw رجوع وكمّل قدّام
-
-السر: اللفة كلها بالـ Roll، مو بالـ Pitch.
-
-⚠️ جرّبها بالـ Simulator أول
-
-احفظها لجلستك الجاية، وارسلها لربعك اللي يطيرون FPV 🔥
-شنو الحركة اللي تبيها بالحلقة الجاية؟ 👇
-
-#FPV #FPVFreestyle #PowerLoop #درون #الكويت</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
