@@ -4,6 +4,7 @@
   // Articles with a full page on this site, newest first. Add new ones at the top.
   // "blogger" is the path of the same post on Blogger, if it was published there too.
   const SITE_ARTICLES = [
+    { date: '2026-12-30', href: '/articles/phone-fpv-goggles/', title: 'نظارة FPV بـ 3 دولارات فقط !!' },
     { date: '2026-12-29', href: '/articles/best-tiny-whoop/', title: 'أفضل درون Tiny Whoop: كيف تختار الأنسب لك؟' },
     { date: '2026-12-27', href: '/articles/fpv-speeds/', title: 'كل السرعات في FPV: ما الفرق بينها؟' },
     { date: '2026-12-27', href: '/articles/sd-cards-fpv/', title: 'بطاقات الذاكرة لأجهزة FPV: أي بطاقة تناسب جهازك؟' },
