@@ -19,8 +19,13 @@
     const r = n % 100;
     return n.toLocaleString('en-US') + (r >= 3 && r <= 10 ? ' قراءات' : ' قراءة');
   }
-  // GoatCounter caches this number for up to 4 hours. A new page, or a blocked request, shows nothing.
-  fetch(SITE + '/counter/' + encodeURIComponent(location.pathname) + '.json')
+  // GoatCounter keeps the answer for one address for hours, and a page first asked about before its first
+  // read can stay stuck at 0. So the address changes every 4 hours: "start" is a date before the counter
+  // existed (it leaves nothing out), and "end" is tomorrow.
+  const now = new Date();
+  const start = '2026-11-0' + (1 + Math.floor(now.getUTCHours() / 4));
+  const end = new Date(now.getTime() + 864e5).toISOString().slice(0, 10);
+  fetch(SITE + '/counter/' + encodeURIComponent(location.pathname) + '.json?start=' + start + '&end=' + end)
     .then((r) => (r.ok ? r.json() : null))
     .then((d) => {
       const n = d ? Number(String(d.count).replace(/\D/g, '')) : 0;
