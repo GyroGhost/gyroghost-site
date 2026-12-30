@@ -13,6 +13,7 @@ Arabic at `/`, English at `/en/`.
 | Hero photo | Upload a landscape photo as `assets/hero.jpg` |
 | WhatsApp number, email | `assets/site.js` → `CONFIG` |
 | Email subscriptions (Buttondown username) | `assets/site.js` → `CONFIG.buttondown` |
+| Visitor counts (GoatCounter) | `assets/counter.js`. Every new page needs `<script src="/assets/counter.js?v=1" defer></script>` before `</body>` |
 | Page text | `index.html` (Arabic) and `en/index.html` (English) |
 
 ## Feed
