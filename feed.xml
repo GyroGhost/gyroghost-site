@@ -6,7 +6,28 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 14:12:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:25:42 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: لماذا الدرون ينقلب عند الإقلاع؟ الحل خطوة بخطوة</title>
+      <link>https://www.youtube.com/watch?v=XEuLp6_mEj4</link>
+      <guid isPermaLink="false">yt:XEuLp6_mEj4</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:03 +0000</pubDate>
+      <description>ترفع الثروتل والدرون ينقلب على ظهره ؟ غالبا مو خربان!
+في الجزء الثاني من عيادة FPV نشخص المشكلة: 4 أسباب، وكل سبب معاه علاجه.
+
+⚠️ مهم: شيل المراوح قبل أي فحص.
+
+🩺 الأسباب:
+1. مروحة راكبة غلط
+2. محرك يدور بالعكس
+3. ترتيب المحركات خطأ
+4. اتجاه الفلايت (الجايرو) غلط
+
+🌐 موقعي الجديد، فيه أدوات مجانية لفحص الإعدادات وتحليل اللوق:
+https://gyroghost.com
+
+💬 درونك شنو مرضه؟ اكتب لي مشكلتك بالتعليقات، ويمكن </description>
+    </item>
     <item>
       <title>فيديو جديد: قيتين جنب بعض.. من وين تبدا اللوب؟ 🏁</title>
       <link>https://www.youtube.com/watch?v=e-sOjkPhvAg</link>
@@ -209,25 +230,6 @@ GyroGhost
       <guid isPermaLink="false">update:9c640438133e</guid>
       <pubDate>Wed, 23 Dec 2026 07:42:48 +0000</pubDate>
       <description>ESC Guide is now live in GyroGhost Lab.</description>
-    </item>
-    <item>
-      <title>فيديو جديد: سباق الأشباح 👻 نفس السرعة، بس الخط يختلف</title>
-      <link>https://www.youtube.com/watch?v=iHfKc9e3hzc</link>
-      <guid isPermaLink="false">yt:iHfKc9e3hzc</guid>
-      <pubDate>Wed, 23 Dec 2026 04:50:44 +0000</pubDate>
-      <description>درونين بنفس السرعة بالضبط
-واحد يلصق بالعلم ❤️ والثاني يوسّع 💙
-
-منو يوصل أول؟ وبكم؟ 👇
-اكتب توقعك قبل لا تطلع النتيجة
-
-خط ضيق = مسافة أقل = لفة أسرع ⏱️
-
-ارسلها لربعك اللي دايم يوسّع 😂
-
-🎮 3D · سباق الأشباح #1
-
-#FPV #FPVRacing #DroneRacing #درون #الكويت</description>
     </item>
     <item>
       <title>مقال جديد: Betaflight 2026.12</title>
