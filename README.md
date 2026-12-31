@@ -15,6 +15,7 @@ Arabic at `/`, English at `/en/`.
 | Email subscriptions (Buttondown username) | `assets/site.js` → `CONFIG.buttondown` |
 | Visitor counts (GoatCounter) | `assets/counter.js`. Every new page needs `<script src="/assets/counter.js?v=1" defer></script>` before `</body>` |
 | Page text | `index.html` (Arabic) and `en/index.html` (English) |
+| About page: contributions, certificates | `about/index.html` (Arabic) and `en/about/index.html` (English). Project logos are in `assets/logos/` |
 
 ## Feed
 
