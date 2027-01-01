@@ -183,11 +183,17 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-
 .sub-form input[type=email]{border-color:transparent}
 .sub-note{color:#8F95A3;font-size:12.5px}
 
-/* question box above the footer, on every page */
-.ask-me{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;margin-block:28px;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:20px}
-.ask-me b{display:block;font-size:20px;line-height:1.5}
-.ask-me span{color:var(--muted);font-size:15px}
-@media (max-width:560px){.ask-me .btn{width:100%}}
+/* Discord bar under the header, on every page */
+.join{display:flex;align-items:center;gap:12px;margin-top:18px;padding:12px 16px;background:#1F2430;color:#fff;border-radius:16px}
+.join svg{flex:none}
+.join div{flex:1;min-width:0}
+.join b{display:block;font-size:17px;line-height:1.4}
+.join span{display:block;color:#C9CCD6;font-size:14px;line-height:1.5}
+.join .go{flex:none;display:flex;flex-direction:column;align-items:center;gap:6px}
+.join .live{display:flex;align-items:center;gap:5px;font-size:12px;line-height:1.3;white-space:nowrap}
+.join .live::before{content:'';width:7px;height:7px;border-radius:50%;background:#3BD16F}
+.join .live[hidden]{display:none}
+.join .btn{width:100%}
 
 /* footer */
 footer{border-top:1px solid var(--line);background:var(--card);margin-top:20px}
