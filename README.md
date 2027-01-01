@@ -14,6 +14,8 @@ Arabic at `/`, English at `/en/`.
 | WhatsApp number, email | `assets/site.js` → `CONFIG` |
 | Email subscriptions (Buttondown username) | `assets/site.js` → `CONFIG.buttondown` |
 | Visitor counts (GoatCounter) | `assets/counter.js`. Every new page needs `<script src="/assets/counter.js?v=1" defer></script>` before `</body>` |
+| Question box above the footer | `<aside>` before `<footer>` in every page. The WhatsApp number is in its link, so change it there as well as in `CONFIG` |
+| Search engines | `sitemap.xml`. Add a line for every new page |
 | Page text | `index.html` (Arabic) and `en/index.html` (English) |
 | About page: contributions, certificates | `about/index.html` (Arabic) and `en/about/index.html` (English). Project logos are in `assets/logos/` |
 
