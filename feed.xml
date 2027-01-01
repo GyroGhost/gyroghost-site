@@ -6,7 +6,42 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 14:25:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:40:57 +0000</lastBuildDate>
+    <item>
+      <title>مقال جديد: نظارة DJI للـ Analog: G3 أو N3</title>
+      <link>https://gyroghost.com/articles/dji-g3-n3-analog/</link>
+      <guid isPermaLink="false">update:02699d01f5a8</guid>
+      <pubDate>Fri, 01 Jan 2027 09:40:57 +0000</pubDate>
+      <description>New article (Arabic): DJI goggles for Analog, G3 or N3</description>
+    </item>
+    <item>
+      <title>فيديو جديد: كل خانة بالبوصلة وشنو معناها 🔥</title>
+      <link>https://www.youtube.com/watch?v=EJfew9MC7RQ</link>
+      <guid isPermaLink="false">yt:EJfew9MC7RQ</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:18 +0000</pubDate>
+      <description>فيديو تعليمي: شرح قسم البوصلة خانة خانة 👇
+
+🔴 Magnetometer Alignment
+اتجاه تركيب البوصلة على الدرون
+
+🔴 Magnetic Declination
+الفرق بين الشمال المغناطيسي والشمال الحقيقي
+
+🔴 Detect
+يجيب القيم حسب موقعك، وتأكد إن الموقع صح
+
+🔴 Inclination
+زاوية ميلان المجال المغناطيسي داخل الأرض
+
+🔴 Field Strength
+قوة المجال المغناطيسي بمنطقتك
+
+🔴 Cal Values
+تصحيح المعايرة لكل محور
+
+🔴 Save Values
+يحفظ أرقام المعايرة إذا غ</description>
+    </item>
     <item>
       <title>فيديو جديد: لماذا الدرون ينقلب عند الإقلاع؟ الحل خطوة بخطوة</title>
       <link>https://www.youtube.com/watch?v=XEuLp6_mEj4</link>
@@ -206,23 +241,6 @@ main
 4. فعّل المصدر وابحث عن:
 GyroGhost
 5. اختر نسختك، راجع الخيارات، وبعدها A</description>
-    </item>
-    <item>
-      <title>فيديو جديد: شلون توصلك صورة الدرون بدون سلك؟ 👀</title>
-      <link>https://www.youtube.com/watch?v=ncMfp8_LEIA</link>
-      <guid isPermaLink="false">yt:ncMfp8_LEIA</guid>
-      <pubDate>Thu, 24 Dec 2026 04:36:36 +0000</pubDate>
-      <description>1️⃣ الكاميرا: الضوء يصير كهربا
-2️⃣ الكيبل: يوصّل الإشارة للـ VTX
-3️⃣ الـ VTX: يركّبها على موجة 5.8GHz
-4️⃣ الهوائي: يطلقها بالجو
-5️⃣ الـ Goggles: تفكها وترجعها صورة
-
-💡 ما عندك صورة؟ افحصهم بنفس الترتيب
-
-احفظها لأول درون تركّبه 📌
-
-#FPV #VTX #تعليم #درون #الكويت</description>
     </item>
     <item>
       <title>أداة ESC Guide متاحة الآن في GyroGhost Lab.</title>
