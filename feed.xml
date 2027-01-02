@@ -6,7 +6,23 @@
     <description>كل جديد GyroGhost: فيديوهات، مقالات، وتحديثات.</description>
     <language>ar</language>
     <atom:link href="https://gyroghost.com/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 01 Jan 2027 09:40:57 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:06:32 +0000</lastBuildDate>
+    <item>
+      <title>فيديو جديد: شلون توصل الصورة من الدرون لشاشتك؟ 📡</title>
+      <link>https://www.youtube.com/watch?v=pd3K7ZpmFgQ</link>
+      <guid isPermaLink="false">yt:pd3K7ZpmFgQ</guid>
+      <pubDate>Sat, 02 Jan 2027 04:02:00 +0000</pubDate>
+      <description>1️⃣ الشريحة تستلم رقم القناة
+2️⃣ تضبط موجتها على التردد، مثلاً R1 يعني 5658 MHz
+3️⃣ تركّب صورة الكاميرا على الموجة
+4️⃣ تتقوى وتطلع من الهوائي
+5️⃣ الـ Goggles تلقط نفس الرقم بس
+6️⃣ تفك الموجة، وتطلع لك الصورة
+
+الشرح عن الـ Analog
+
+انت على أي قناة؟ 👇</description>
+    </item>
     <item>
       <title>مقال جديد: نظارة DJI للـ Analog: G3 أو N3</title>
       <link>https://gyroghost.com/articles/dji-g3-n3-analog/</link>
@@ -221,26 +237,6 @@ https://gyroghost.com
 
 احفظ الفيديو وارجع له قبل لا تسأل 📌
 وتابعني </description>
-    </item>
-    <item>
-      <title>فيديو جديد: لا تضبط درونك من الصفر! 🔥 إعدادات مسبقة مجانية للمبتدئين | Betaflight 2026.12</title>
-      <link>https://www.youtube.com/watch?v=uNvFTaxVtuQ</link>
-      <guid isPermaLink="false">yt:uNvFTaxVtuQ</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:28 +0000</pubDate>
-      <description>أول درون لك وضايع بين إعدادات Betaflight؟ 🔥
-سويت لك إعدادات مسبقة مجانية للمبتدئين، تختار اللي يناسبك وتضغط Apply.
-
-⬇️ رابط الإعدادات المسبقة:
-https://github.com/GyroGhost/gyroghost-presets
-
-📌 طريقة الإضافة في Betaflight:
-1. افتح صفحة Presets
-2. اضغط Preset Sources وبعدها Add
-3. حط الرابط اللي فوق، وفي خانة Branch اكتب:
-main
-4. فعّل المصدر وابحث عن:
-GyroGhost
-5. اختر نسختك، راجع الخيارات، وبعدها A</description>
     </item>
     <item>
       <title>أداة ESC Guide متاحة الآن في GyroGhost Lab.</title>
