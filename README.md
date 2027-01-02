@@ -1,6 +1,6 @@
 # GyroGhost
 
-The GyroGhost website: free FPV tools, tuning and setup services, and the latest videos.
+The GyroGhost website: free FPV tools, tuning and setup help, and the latest videos.
 Arabic at `/`, English at `/en/`.
 
 ## Updating the site

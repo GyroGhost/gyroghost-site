@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GyroGhost · FPV drone setup and tuning</title>
-<meta name="description" content="Free tools, FPV drone tuning and setup services, and guides from Bader.">
+<meta name="description" content="Free tools, help with FPV drone tuning and setup, and guides from Bader.">
 <meta property="og:title" content="GyroGhost · FPV drone setup and tuning">
-<meta property="og:description" content="Free tools, FPV drone tuning and setup services, and guides from Bader.">
+<meta property="og:description" content="Free tools, help with FPV drone tuning and setup, and guides from Bader.">
 <meta property="og:type" content="website">
 <link rel="alternate" hreflang="ar" href="../">
 <link rel="alternate" type="application/rss+xml" title="GyroGhost" href="../feed.xml">
@@ -28,13 +28,13 @@
         <li><a href="about/">About</a></li>
         <li><a href="#tools">Tools</a></li>
         <li><a href="#problems">Problems and fixes</a></li>
-        <li><a href="#services">Services</a></li>
+        <li><a href="#services">Help</a></li>
         <li><a href="#latest">Latest</a></li>
         <li><a href="#articles">Articles</a></li>
         <li><a href="#subscribe">Newsletter</a></li>
       </ul>
     </nav>
-    <a class="btn primary" href="#order">Request a service</a>
+    <a class="btn primary" href="#order">Ask for help</a>
   </div>
   <div class="ticker" id="ticker" hidden>
     <div class="wrap ticker-in">
@@ -57,10 +57,10 @@
     <div class="hero-text">
       <p class="kicker">FPV · Betaflight · EdgeTX · ExpressLRS</p>
       <h1>Everything you need to set up your drone, in one place</h1>
-      <p class="lead">Free tools, tuning and setup services, and guides from Bader.</p>
+      <p class="lead">Free tools, help with tuning and setup, and guides from Bader.</p>
       <div class="cta">
         <a class="btn primary" href="#tools">Try the tools</a>
-        <a class="btn ghost" href="#services">Browse services</a>
+        <a class="btn ghost" href="#services">How I can help</a>
       </div>
     </div>
     <figure class="hero-fig">
@@ -97,35 +97,33 @@
   </section>
 
   <section class="wrap" id="services">
-    <h2>Services</h2>
-    <p class="sub">Send me your problem or your files, and I'll put together the fix and follow up with you.</p>
+    <h2>Help</h2>
+    <p class="sub">Send me your problem or your files, and I'll help you fix it.</p>
     <ul class="services">
-        <li><div class="t"><b>Blackbox log reading</b><span>Send your BBL file and get a report with suggested PID and filter values.</span></div><span class="price">$10</span></li>
-        <li><div class="t"><b>Settings review</b><span>Send your diff all and get it back fixed, with every change explained.</span></div><span class="price">$10</span></li>
-        <li><div class="t"><b>Remote setup</b><span>A screen-share session: Betaflight, ELRS, ESC and your radio.</span></div><span class="price">After a check</span></li>
-        <li><div class="t"><b>Online courses</b><span>Learn to set up and tune your drone from home, step by step.</span></div><span class="price">To be announced</span></li>
+        <li><div class="t"><b>Blackbox log reading</b><span>Send your BBL file and get a report with suggested PID and filter values.</span></div></li>
+        <li><div class="t"><b>Settings review</b><span>Send your diff all and get it back fixed, with every change explained.</span></div></li>
+        <li><div class="t"><b>Remote setup</b><span>A screen-share session: Betaflight, ELRS, ESC and your radio.</span></div></li>
     </ul>
 
     <form class="order" id="orderForm" novalidate>
       <div id="order">
-        <h3>Orders and questions</h3>
+        <h3>Send me your problem</h3>
         <p>Fill in your details and what you need, and your message reaches me on WhatsApp or email.</p>
       </div>
       <div class="grid">
         <label>Name<input name="name" type="text" autocomplete="name" required></label>
         <label>Your number or email<input name="contact" type="text" dir="auto" autocomplete="email"></label>
-        <label>Service
+        <label>Type of help
           <select name="service">
               <option>General question</option>
               <option>Blackbox log reading</option>
               <option>Settings review</option>
               <option>Remote setup</option>
-              <option>Online courses</option>
           </select>
         </label>
         <label>Drone details<input name="drone" type="text" dir="auto" placeholder="Optional: 5 inch, Betaflight, ELRS"></label>
       </div>
-      <label>What do you need?<textarea name="msg" rows="4" dir="auto" placeholder="Describe the problem or request" required></textarea></label>
+      <label>What do you need?<textarea name="msg" rows="4" dir="auto" placeholder="Describe the problem" required></textarea></label>
       <p class="err" role="alert" hidden>Add your name and what you need before sending.</p>
       <div class="send">
         <button class="btn primary" type="button" id="sendWa">Send on WhatsApp</button>
@@ -200,14 +198,13 @@
 <div class="chat">
   <section class="panel" id="chatPanel" aria-label="Ask the assistant" hidden>
     <div class="panel-head">
-      <div><h2>Ask the assistant</h2><p>Quick answers about the tools and services</p></div>
+      <div><h2>Ask the assistant</h2><p>Quick answers about the tools and help</p></div>
       <button class="x" type="button" id="chatClose" aria-label="Close">&times;</button>
     </div>
     <div class="msgs" id="chatMsgs" aria-live="polite"><div class="msg">Hi! Pick a question below or type your own.</div></div>
     <div class="quick">
         <button type="button">Which tool is right for me?</button>
-        <button type="button">What are the prices?</button>
-        <button type="button">How do I request a service?</button>
+        <button type="button">How do I ask for help?</button>
         <button type="button">My drone shakes, what should I do?</button>
     </div>
     <form class="ask" id="chatForm">
@@ -218,7 +215,7 @@
   <button class="btn primary fab" type="button" id="chatFab" aria-expanded="false" aria-controls="chatPanel">Ask the assistant</button>
 </div>
 
-<script src="../assets/site.js?v=16" defer></script>
+<script src="../assets/site.js?v=18" defer></script>
 <script src="../assets/articles.js?v=5" defer></script>
 <script src="/assets/counter.js?v=1" defer></script>
 <script src="/assets/discord.js?v=1" defer></script>

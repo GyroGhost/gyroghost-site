@@ -56,7 +56,7 @@ def build_email(new):
 <ul>
 {rows}
 </ul>
-<p>كل الأدوات والخدمات على <a href="{SITE}">gyroghost.com</a></p>
+<p>كل الأدوات والشروحات على <a href="{SITE}">gyroghost.com</a></p>
 <p>بدر · GyroGhost</p>
 </div>"""
     return subject[:200], body
